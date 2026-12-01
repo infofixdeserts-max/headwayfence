@@ -21,16 +21,16 @@ URL: https://headwayfence.com/
 
 Virtual fencing for cattle with solar ear tags | Headway
 Skip to the page
-Photo: USDAgov , Public domain , cropped
 Virtual fencing for cattle, and the whole ranch in one app.
 Draw the fence on a map. A solar ear tag holds it with sound. One app plans the grazing, keeps the herd records and drafts the paperwork.
 Less fence to fix. Fresh grass on time. More of your day back.
 Tell us about your place How it works
 Where we are: tags in testing, no tag on a cow yet, patent pending. The app is in development.
-Cattle built for beef herds
-Ear tag no collar to fit
-Sun no batteries to change
-No bars the fence still holds
+The yellow tags in the photo are ordinary ID tags, not Headway tags. Photo: USDAgov , Public domain , cropped
+Cattle Built for beef herds.
+Ear tag No collar to fit or refit.
+Sun No batteries to change.
+No bars The fence still holds.
 How it works
 Three steps from wire to a line on a map.
 1
@@ -69,25 +69,25 @@ The calving board shows who is due and who to watch. The crew phone points the w
 Storm coming
 The lead tag hears lightning. You get a warning and can move the herd off the high ground.
 No bars out back
-The app keeps working with no signal and catches up when it can. The fence never needed it.
+The app is built to keep working with no signal and catch up later. The tags hold the fence without it.
 Tax time
 Expenses already sit on the right line of your farm tax form. Your accountant gets one file.
 A day with Headway
 The app is in development. Screens show demo data.
 Why it matters
 Rotational grazing, without the fence work.
-Photo: USDA NRCS Texas , Public domain , resized
 Better grass
 Short grazing and long rest let grass grow back. Extension guides talk about 20 to 30 days of rest, more when it grows slowly. A line on a map makes that easy to do.
 Rest days for grass
-Photo: Photo by Bob Nichols, USDA Natural Resources Conservation Service. , Public domain , resized
+Photo: USDA NRCS Texas , Public domain , cropped
 Less fence to fix
 Keep your boundary fence. Draw the inside fences on the map instead of building, walking and fixing them.
 Rotation without inside fences
-Photo: Photo by Scott Bauer, USDA Natural Resources Conservation Service. , Public domain , resized
+Photo: Bob Nichols, USDA Natural Resources Conservation Service , Public domain , cropped
 Care for the land
 Keep cattle off creek banks, wet ground and new seedings with keep-out zones. Let the banks heal.
 Keep-out zones
+Photo: USDA NRCS Texas , Public domain , cropped
 Paddock planner
 Your paddocks, drawn for you.
 Tell it your herd, your grazing days and your rest days. It splits the place into even paddocks and numbers them in grazing order.
@@ -107,7 +107,7 @@ We would rather be trusted than look finished. Here is what is built and what is
 Ear tags In testing. No tag has been on a cow yet. Not for sale.
 Ranch app In development. Screens on this site show demo data.
 Paddock planner Working inside the app in development, on real map data.
-Health sensing and the camera tag In development, on a newer version of the tag.
+Health sensing, camera tag In development, on a newer version of the tag.
 Patent Pending.
 Price Not set yet. We will say it plainly before the first sale.
 Questions
@@ -153,7 +153,7 @@ Draw the line in the app. Every tag gets it.
 Fence anything in or out.
 Grazing strips, creek banks, water points and pivot towers, all from the map. Choosing where cattle graze, and for how long, builds better soil and better grass.
 A virtual fence is a management tool. It does not replace your boundary and road fences.
-Photo: Photo by Bob Nichols, USDA Natural Resources Conservation Service. , Public domain , resized
+Photo: Bob Nichols, USDA Natural Resources Conservation Service , Public domain , resized
 Sources
 University of Arizona Extension: Foundations of Virtual Fencing, Training and Animal Welfare
 Nebraska Extension: What Virtual Fencing System Makes Sense for You?
@@ -172,33 +172,33 @@ URL: https://headwayfence.com/virtual-fencing/welfare.html
 Is virtual fencing humane? Our welfare rules | Headway
 Skip to the page
 Animal welfare: sound first, every time
-Is virtual fencing humane? We think it can be, if the rules are built into the tag and nobody can turn them off. Here are ours.
+Is virtual fencing humane? We think it can be, when the limits are built into the tag and cannot be switched off. Here are ours.
 Sound first, always
 Every cue starts with a tone. The tone gets stronger as she keeps walking out. Most cattle turn on the tone.
 Stimulus off until you turn it on
-A new tag plays tones only. A person has to turn the last step on for each animal. Its strength is fixed by the tag and is not a setting.
+A new tag plays tones only. A person has to turn the last step on for each animal. The strength of the stimulus is fixed by the tag and is not a setting.
 Never when unsure
-If the tag is not sure where the cow is, it does nothing at all. No cue on a bad or old position.
+If the tag is not sure where the cow is, it does nothing at all. No cue on a weak or out-of-date position.
 Never on the way back
-A cow heading back toward the paddock is never cued. Turning around is the right answer, and the tag lets her.
+A cow heading back toward the paddock is never cued. Turning back is what we want, so the tag stays quiet.
 Never while running
 A scared or running animal is left alone.
 Hard limits
 A cap on stimuli for each crossing, each hour and each day, with a rest gap between them.
 She keeps walking away
-If a cow goes too far past the line, or hits a limit, the tag stops the stimulus, goes quiet and tells you where she is. A cow is never trapped on the wrong side.
+If a cow goes too far past the line, or hits a limit, the tag stops the stimulus, goes quiet and tells you where she is. A cow is never left getting cued on the wrong side.
 The fence never moves onto a cow
 When a paddock changes, the app refuses a new line that would put a cow on the wrong side of it.
 Calves and calving
-Calves under 6 months and cows close to calving get tones only. The calving lock lifts by itself 72 hours after she calves.
+Calves under 6 months and cows close to calving get tones only, never the stimulus. For a cow, that lock lifts by itself 72 hours after she calves.
 Pause for feeding
-Pause a group while you feed or work them, and their tags stay quiet.
+Pause a group while you feed or handle them, and their tags stay quiet.
 Built in, not a setting
 These rules live in the tag and in the app. The welfare limits are tested in our firmware with a test for each rule. You can change how many warning tones come first and the limits, inside bounds the tag enforces. You cannot remove them.
 No tag has been on a cow yet. When the first tags go on cattle, we will watch how the herd learns and we will share what we find.
 Photo: Hubert Berberich (HubiB) , CC BY 3.0 , resized
 What research says about learning
-Extension researchers explain that cattle learn a virtual fence by association: a sound paired with a cue, until the sound alone is enough. Good training and good limits are what keep the system kind. Read the University of Arizona fact sheet .
+Extension researchers explain that cattle learn a virtual fence by association: a sound paired with a cue, until the sound alone is enough. Good training and firm limits matter most. Read the University of Arizona fact sheet .
 Sources
 University of Arizona Extension: Foundations of Virtual Fencing, Training and Animal Welfare
 Read next
@@ -261,7 +261,7 @@ Keep the herd off the yard and the road gate.
 Fence around a pivot or a bog with no posts.
 Rest a new seeding without building a fence around it.
 As many keep-out zones as your place needs.
-Photo: Photo by Scott Bauer, USDA Natural Resources Conservation Service. , Public domain , resized
+Photo: Scott Bauer, USDA Natural Resources Conservation Service , Public domain , resized
 The planner does the obvious ones
 When the paddock planner splits your place, it already leaves ponds, rivers, roads and buildings out of every paddock, with a buffer you choose. You add the rest by hand.
 How the paddock planner works
@@ -907,7 +907,7 @@ A record of how each paddock changes, kept with your grazing plan.
 See your land change
 Good grazing should bring more grass and less bare ground. The camera tag is meant to keep a plain record of it, so you can see what is working.
 Like the health sensing, it is in development and not in the tags being tested today.
-Photo: Photo by Scott Bauer, USDA Natural Resources Conservation Service. , Public domain , resized
+Photo: Scott Bauer, USDA Natural Resources Conservation Service , Public domain , resized
 Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours.
 Get in touch Questions
@@ -929,7 +929,7 @@ The calving board shows who is due and who to watch. The crew phone points the w
 Storm coming
 The lead tag hears lightning. You get a warning and can move the herd off the high ground.
 No bars out back
-The app keeps working with no signal and catches up when it can. The fence never needed it.
+The app is built to keep working with no signal and catch up later. The tags hold the fence without it.
 Tax time
 Expenses already sit on the right line of your farm tax form. Your accountant gets one file.
 No inside fence work
@@ -1029,7 +1029,7 @@ What to keep
 Keep a good boundary fence. USDA NRCS puts a good permanent perimeter fence first in its pasture layout guide.
 Keep water close. NRCS says to keep travel to water under 800 feet for beef cattle.
 Keep the plan flexible. Rest needs change with the season.
-Photo: Photo by Bob Nichols, USDA Natural Resources Conservation Service. , Public domain , resized
+Photo: Bob Nichols, USDA Natural Resources Conservation Service , Public domain , resized
 Sources
 University of Maine Extension: Rotational Grazing
 USDA NRCS: Pasture Management System Layout
