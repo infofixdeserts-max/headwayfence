@@ -143,6 +143,67 @@ footer b{display:block;color:var(--ink);margin-bottom:6px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{transform:none}}
 
+/* W46: photo hero, kicker labels, tag features, rancher's day, value cards, welfare band, guides */
+picture{display:block}
+.kicker{font:600 18px var(--head);color:var(--rb);margin-bottom:8px}
+.hero2{padding:0 0 36px}
+.hero-photo{margin:0}
+.hero-photo img{width:100%;height:auto}
+.hero-photo figcaption{font-size:15px;color:var(--gray);text-align:right;padding:6px 28px 0;max-width:1200px;margin:0 auto}
+.hero-card{position:relative;margin-top:-220px;max-width:740px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:36px 40px}
+.hero-card h1{font-size:clamp(36px,4.1vw,54px)}
+.trio{font:600 21px var(--head);color:var(--olive-deep);margin-top:14px}
+.where{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);color:var(--gray);font-size:17px}
+.where b{color:var(--ink)}
+.split.top{align-items:start}
+.steps.v{grid-template-columns:1fr;gap:20px}
+.steps.v .step{padding-top:14px}
+.steps.four{grid-template-columns:repeat(4,1fr)}
+.feat4{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:22px}
+.feat4 > div,.day > div{border-top:1px solid var(--line);padding:16px 0}
+.feat4 h3,.day h3,.day .h3{font-size:21px;color:var(--olive-deep)}
+.feat4 p,.day p{color:var(--gray);font-size:18px;margin-top:4px}
+.day{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.day.wide{grid-template-columns:repeat(3,1fr)}
+.day > p{grid-column:1/-1;padding-top:10px}
+.vcards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:28px}
+.vcard h3{margin-top:16px}
+.vcard p{color:var(--gray);margin-top:6px}
+.band{background:var(--olive-deep);color:#FFFFFF;padding:64px 0}
+.band h2{color:#FFFFFF}
+.band p{color:#FFFFFF;max-width:44em;margin-top:10px}
+.band .kicker{color:#E9EDD8}
+.band-in{display:flex;gap:36px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.btn.white{background:#FFFFFF;color:var(--olive-deep);border-color:#FFFFFF}
+.btn.white:hover{background:var(--olive-tint)}
+.cards.c2{grid-template-columns:repeat(2,1fr)}
+.card.link{display:block;text-decoration:none;color:inherit}
+.card.link:hover{border-color:var(--olive)}
+.card.link .h3{color:var(--olive-deep)}
+.sources ul{list-style:none;margin-top:8px}
+.sources li{padding:10px 0;border-top:1px solid var(--line);font-size:17px}
+.next{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.next a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:600}
+.next a:hover{border-color:var(--olive);background:var(--olive-tint)}
+section.tight{padding:40px 0}
+.formula{background:var(--olive-tint);border-radius:12px;padding:22px 26px;margin:8px 0 18px}
+.formula p{font:700 26px/1.3 var(--head);color:var(--olive-deep)}
+details.faq summary .q{font:600 22px/1.25 var(--head);margin:0;padding-right:16px}
+.more{margin-top:18px}
+.facts.status th{width:300px}
+@media (max-width:980px){
+  .vcards,.steps.four,.day.wide{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  .hero-card{margin-top:0;border:0;border-radius:0;padding:22px 0 0}
+  .hero-photo figcaption{padding:6px 20px 0}
+}
+@media (max-width:640px){
+  .vcards,.feat4,.day,.day.wide,.cards.c2,.steps.four{grid-template-columns:1fr}
+  .band{padding:48px 0}
+  .formula p{font-size:22px}
+}
+
 /* public site additions */
 .h3{font-size:23px;font-weight:600;font-family:var(--head);line-height:1.12}
 header.top .logo{flex:none;display:block}

@@ -1,59 +1,68 @@
 # Headway
 
-> Headway Ag LLC builds solar ear tags that hold a virtual fence for livestock, and one ranch app for grazing, the herd, money and tax. The app has no subscription. Tags are in testing. Patent pending. Contact: hughheadwayag@gmail.com
+> Headway Ag LLC builds solar ear tags that hold a virtual fence for cattle (cattle only), and one ranch app for paddock planning, grazing, herd records, calving, money and tax drafts. The app has no subscription. Tags are in testing and not for sale; no tag has been on a cow yet. The app is in development. Patent pending. Contact: hughheadwayag@gmail.com
 
 ## Key facts
 
-- Product: Three solar ear tags that hold a virtual fence, and one app for the whole place
-- Livestock: All livestock
-- Worn as: An ear tag, not a collar
-- Power: Charged by the sun. Built to last 15 years
-- Fence: Sound first. A stimulus only as a last step
-- Health: Heart rate, temperature, blood oxygen and movement on every animal
-- Land and wildlife: Pictures of grass and plants, bird and insect life, predator alerts
-- Also does: Moves, splits and guides the herd. Lightning and problem alerts. Weight records with a walk-over scale
-- App: Map, grazing, herd records, money and tax. No subscription
-- Status: Tags in testing. Patent pending
+- Product: Solar ear tags that hold a virtual fence, and one app for the whole ranch
+- Animals: Cattle only. The app can plan other stock, but they need a real or portable fence
+- Worn as: An ear tag, not a collar. One part on each side of the ear, joined by a pin
+- Power: Charged by the sun. No batteries to change. Designed to last 15 years
+- Fence: Sound first. A mild stimulus only as the last step, off until you turn it on
+- No signal: The herd's tags talk to each other. Each tag keeps its fence on its own
+- App: Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
+- In development: Health sensing and a camera tag, on a newer version of the tag
+- Status: Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
 - Contact: hughheadwayag@gmail.com
 
 ## Home
 
-- [Headway: virtual fencing ear tags and a ranch app](https://headwayfence.com/): Draw the fence on a map and solar ear tags hold it. One app runs the grazing, the herd, the money and the tax for all livestock.
+- [Virtual fencing for cattle with solar ear tags | Headway](https://headwayfence.com/): Draw the fence on a map and a solar ear tag holds it with sound. One ranch app plans grazing, keeps herd records and drafts the tax. Cattle only.
 
 ## Virtual fencing
 
-- [How virtual fencing for livestock works | Headway](https://headwayfence.com/virtual-fencing/): Draw a fence on a map and send it to solar ear tags. Animals hear a tone at the line and turn back. Strips, keep-out zones and moves, explained.
-- [Strip grazing with a virtual fence | Headway](https://headwayfence.com/virtual-fencing/breaks.html): Give the herd fresh grass every day or two with no temporary fence. Ready-made strips, days of grass per strip, and moves in one tap from the app.
-- [Keep-out zones: creeks, yards and pivots | Headway](https://headwayfence.com/virtual-fencing/keep-out-zones.html): Keep livestock off creek banks, the yard, pivot towers and bogs with keep-out zones drawn on a map. No posts, no wire, as many zones as you need.
-- [Guide, split and move the herd from an app | Headway](https://headwayfence.com/virtual-fencing/herding.html): The virtual fence can move. Walk a mob to new ground, split calves or steers into their own group, and move the herd on a schedule from the app.
-- [Virtual fencing and animal welfare | Headway](https://headwayfence.com/virtual-fencing/welfare.html): Headway tags use sound first and a stimulus only as a last step, with strict limits. Animals walking back or running are always left alone.
-- [How to choose a virtual fence for livestock | Headway](https://headwayfence.com/virtual-fencing/choosing.html): Questions to ask any virtual fencing company before you buy: yearly cost, cloudy days, no signal, keep-out zones and welfare, with Headway's answers.
+- [How virtual fencing for cattle works | Headway](https://headwayfence.com/virtual-fencing/): Draw a fence on a map and send it to solar ear tags. Cattle hear a tone at the line and learn to turn back. How it works, how cattle learn it, and its limits.
+- [Is virtual fencing humane? Our welfare rules | Headway](https://headwayfence.com/virtual-fencing/welfare.html): Sound first, a mild stimulus only as the last step and off until you turn it on. Never when unsure, never on the way back, tones only for calves.
+- [Strip grazing cattle with a virtual fence | Headway](https://headwayfence.com/virtual-fencing/breaks.html): Why strip graze, what research says about grazing days per acre, and how Headway draws front and back fences on a map with no temporary wire.
+- [Keep-out zones for cattle: creeks, yards, pivots | Headway](https://headwayfence.com/virtual-fencing/keep-out-zones.html): Keep cattle off creek banks, the yard, pivot towers, bogs and new seedings with keep-out zones drawn on a map. No posts, no wire, as many as you need.
+- [How to move cattle without fencing | Headway](https://headwayfence.com/virtual-fencing/herding.html): Guide a group of cattle to new ground, split calves or steers into their own group, and move the herd on a schedule from an app, with no inside fence.
+- [Ear tag or collar? Collarless virtual fencing | Headway](https://headwayfence.com/virtual-fencing/ear-tag-or-collar.html): Collar or ear tag for a virtual fence? The honest trade: fitting, refitting, size, weight and power, and why Headway chose a solar ear tag for cattle.
+- [How to choose a virtual fence for cattle | Headway](https://headwayfence.com/virtual-fencing/choosing.html): Questions to ask before you buy a virtual fence: the full yearly cost, base stations, no signal, collar or ear tag, welfare limits. With Headway's answers.
 
 ## The ear tag
 
-- [Solar livestock ear tag for virtual fencing | Headway](https://headwayfence.com/ear-tag/): A solar ear tag that holds a virtual fence and shows where every animal is, how it is doing, and when one needs you. No collar to snap or catch.
-- [Heart rate and temperature on every animal | Headway](https://headwayfence.com/ear-tag/health.html): The Headway herd tag tracks heart rate, temperature, blood oxygen and movement on every animal, and warns you when one drifts from its normal.
-- [Land and wildlife monitoring from the herd | Headway](https://headwayfence.com/ear-tag/wildlife.html): Headway tags see and hear your land as the herd grazes: grass and plants, weeds, birds, insects, and alerts for wolves, coyotes and dogs.
-- [Automatic livestock weight records | Headway](https://headwayfence.com/ear-tag/weighing.html): The tag does not weigh. It works with a walk-over scale, so every weight saves to the right animal with no typing, on the days you pick.
-- [Tap a tag: livestock records in the field | Headway](https://headwayfence.com/ear-tag/tap-a-tag.html): Hold your phone to a Headway ear tag and that animal's record opens in the field, even with no signal. Handy for the vet in the pen.
-- [Lightning alerts for livestock | Headway ear tags](https://headwayfence.com/ear-tag/lightning.html): Headway warns you when lightning is close to the herd, and one tap moves the animals off high ground or away from a lone tree to safer ground.
-- [Solar powered livestock ear tag | Headway](https://headwayfence.com/ear-tag/solar.html): Headway ear tags are charged by the sun, with no batteries to change and no charging station. Sealed against rain, mud and dust, and built to last 15 years.
-- [Virtual fencing with no cell signal | Headway](https://headwayfence.com/ear-tag/coverage.html): Ranches have dead spots. Headway tags keep the fence and the grazing plan on their own, and the app tells you if a tag has not checked in for a day.
+- [Virtual fence ear tag for cattle, solar powered | Headway](https://headwayfence.com/ear-tag/): A solar ear tag that holds a virtual fence for cattle and shows where every animal is. One part each side of the ear, no collar. In testing, not for sale yet.
+- [Solar ear tag for cattle, no batteries to change | Headway](https://headwayfence.com/ear-tag/solar.html): Headway ear tags are charged by the sun, with no batteries to change and no charging station. Sealed against rain, mud and dust, designed to last 15 years.
+- [Virtual fencing for cattle with no cell signal | Headway](https://headwayfence.com/ear-tag/coverage.html): Ranches have dead spots. Headway tags keep the fence on their own and pass news along the herd, with no tower to build. The app tells you if a tag goes quiet.
+- [Lightning alerts for cattle | Headway ear tags](https://headwayfence.com/ear-tag/lightning.html): The Headway lead tag listens for lightning and warns you when a storm nears the herd, so one tap can move cattle off high ground or away from lone trees.
+- [Automatic cattle weight records | Headway](https://headwayfence.com/ear-tag/weighing.html): The tag does not weigh. It works with a walk-over scale, so every weight saves to the right animal with no typing, on the days you pick.
+- [Tap a tag: cattle records in the field | Headway](https://headwayfence.com/ear-tag/tap-a-tag.html): Hold your phone to a Headway ear tag and that animal's record opens in the field, even with no signal. Handy for the vet in the pen.
+- [Cattle health sensing in an ear tag (in development)](https://headwayfence.com/ear-tag/health.html): Heart rate, blood oxygen and skin temperature sensing is in development on a newer Headway herd tag. What it is for, and what the app flags today.
+- [Grass and land pictures from the herd | Headway](https://headwayfence.com/ear-tag/wildlife.html): A Headway camera tag in development will take pictures of grass cover, bare ground and weeds as the herd grazes, paddock by paddock, season by season.
 
 ## The app
 
-- [Ranch app with a live map and no subscription | Headway](https://headwayfence.com/software/): One ranch app with no subscription: a live map of every animal, virtual fence strips, grazing plans, herd records, money and farm tax in one place.
-- [Auto grazing and a season grazing planner | Headway](https://headwayfence.com/software/grazing.html): Plan which mob grazes where and when. The herd moves on time by itself, and you see the plan next to where the animals really grazed.
-- [Save time on the ranch: jobs, reminders, auto moves](https://headwayfence.com/software/time.html): No fence to build, moves that happen on their own, one list of today's jobs and reminders that come on time. Headway gives you back your time.
-- [Livestock health, breeding and lifetime records | Headway](https://headwayfence.com/software/records.html): Every animal's story in one place, from birth to sale: family lines, vaccines and treatments with withdrawal dates, weights and every paddock.
+- [Ranch app for grazing, herd and calving, no subscription](https://headwayfence.com/software/): One ranch app with no subscription: paddock planner, season grazing plan, herd records, calving board, money and farm tax drafts. In development.
+- [Paddock planner app for rotational grazing | Headway](https://headwayfence.com/software/planner.html): Click your place, tell it your herd and rest days, and get even paddocks around ponds, creeks, roads and buildings in grazing order. Edit by hand.
+- [Grazing plan app for the whole season | Headway](https://headwayfence.com/software/grazing.html): Plan which group grazes where and when. Moves happen on time once you OK them, and you see the plan next to where the cattle really grazed.
+- [Calving board app for beef herds | Headway](https://headwayfence.com/software/calving.html): Due dates from breeding or pregnancy checks, cows to watch on a map, a crew phone view that points the way, and calves linked to their mothers.
+- [Cattle health, breeding and lifetime records | Headway](https://headwayfence.com/software/records.html): Every animal's story in one place, from birth to sale: family lines, vaccines and treatments with withdrawal dates, weights and every paddock.
+- [A rancher's day: save time on the ranch with Headway](https://headwayfence.com/software/time.html): Every animal on one screen, moves from the kitchen table, a calving board, lightning alerts and tax drafts. How Headway gives a rancher back time.
 - [Ranch cash flow and money planning | Headway](https://headwayfence.com/software/money.html): Plan the year and see where the money really goes. Add an expense in 3 taps, spot anything over budget, and have every entry ready for tax time.
-- [Farm tax forms filled in as you go | Headway](https://headwayfence.com/software/tax.html): The Headway app fills in the farm tax form for the country you are in. Every expense lands on the right line, ready for your accountant at year end.
+- [Farm tax forms drafted as you go | Headway](https://headwayfence.com/software/tax.html): The Headway app drafts the farm tax form for the country you are in. Every expense lands on the right line, ready for your accountant at year end.
 - [No subscription for the Headway ranch app](https://headwayfence.com/software/license.html): The Headway ranch app has no subscription. Headway Ag LLC owns it and licenses it to you, and your farm data stays yours to export any time.
+
+## Grazing guides
+
+- [Grazing guides for cattle ranchers | Headway](https://headwayfence.com/grazing/): Plain guides to rotational grazing for cattle: grazing without inside fences, how many paddocks you need, rest days for grass and strip grazing, with sources.
+- [Rotational grazing without inside fences | Headway](https://headwayfence.com/grazing/rotational-grazing-without-fences.html): How to rotate cattle without building inside fence: what rotation needs, temporary wire, herding, water and virtual fencing, and what to keep. With sources.
+- [How many paddocks do you need for rotational grazing?](https://headwayfence.com/grazing/how-many-paddocks.html): The rule extension guides use: rest days divided by grazing days, plus one. A worked example, how to size each paddock, and a planner that does the sums.
+- [How many rest days does pasture need? | Headway](https://headwayfence.com/grazing/rest-days.html): What extension guides say about rest days between grazings, why rest changes with the season, and how to plan rest and check it in the paddock.
 
 ## Company
 
-- [About Headway Ag LLC | Virtual fencing for livestock](https://headwayfence.com/about.html): Headway Ag LLC builds solar ear tags that hold a virtual fence for livestock, and one ranch app for grazing, the herd, money and tax. Patent pending.
-- [Get in touch with Headway | Virtual fencing](https://headwayfence.com/contact.html): Email Headway Ag LLC at hughheadwayag@gmail.com. Tell us about your place: the ground, the stock and the weather. We read every message.
-- [Virtual fencing questions answered | Headway](https://headwayfence.com/faq.html): Answers about Headway virtual fencing: welfare, ear tag or collar, solar power, no cell signal, lightning, which animals, cost and when to buy.
-- [Ranch and virtual fencing words explained | Headway](https://headwayfence.com/glossary.html): Plain meanings for virtual fencing and ranch words: strip, mob, keep-out zone, stocking rate, grazing days, walk-over scale and withdrawal period.
+- [About Headway Ag LLC | Virtual fencing for cattle](https://headwayfence.com/about.html): Headway Ag LLC builds solar ear tags that hold a virtual fence for cattle, and one ranch app for grazing, the herd, money and tax. Patent pending.
+- [Get in touch with Headway | Virtual fencing for cattle](https://headwayfence.com/contact.html): Email Headway Ag LLC at hughheadwayag@gmail.com. Tell us about your place: the ground, the cattle and the weather. We read every message.
+- [Virtual fencing for cattle: questions answered | Headway](https://headwayfence.com/faq.html): Answers about Headway: when you can buy, which animals, welfare, ear tag or collar, solar power, no signal, weight, cost and legal boundary fences.
+- [Ranch and virtual fencing words explained | Headway](https://headwayfence.com/glossary.html): Plain meanings for virtual fencing and ranch words: strip, group, keep-out zone, stocking rate, grazing days, parcel line and withdrawal period.
 - [Privacy and cookie choice on headwayfence.com](https://headwayfence.com/privacy.html): What headwayfence.com counts, what it stores in your browser, and how to opt out. No cookies, no ads, no personal profiles. Run by Headway Ag LLC.
