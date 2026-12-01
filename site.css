@@ -240,6 +240,7 @@ main > section.hero2:first-child{padding:0 0 24px}
 p,li{text-wrap:pretty}
 .hero-facts{align-self:center}
 @media (max-width:480px){.hero-card .row .btn{flex:1 1 100%;justify-content:center}}
+.legend{font-size:16px;color:var(--gray);margin-top:10px}
 
 /* public site additions */
 .h3{font-size:23px;font-weight:600;font-family:var(--head);line-height:1.12}
