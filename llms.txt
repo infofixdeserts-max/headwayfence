@@ -11,7 +11,7 @@
 - Fence: Sound first. A mild stimulus only as the last step, off until you turn it on
 - No signal: The herd's tags talk to each other. Each tag keeps its fence on its own
 - App: Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
-- In development: Health sensing and a camera tag, on a newer version of the tag
+- In development: Health and heat stress sensing, a camera tag, and listening for birds, insects and predators, on a newer version of the tag
 - Status: Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
 - Contact: hughheadwayag@gmail.com
 
@@ -38,7 +38,7 @@
 - [Automatic cattle weight records | Headway](https://headwayfence.com/ear-tag/weighing.html): The tag does not weigh. It works with a walk-over scale, so every weight saves to the right animal with no typing, on the days you pick.
 - [Tap a tag: cattle records in the field | Headway](https://headwayfence.com/ear-tag/tap-a-tag.html): Hold your phone to a Headway ear tag and that animal's record opens in the field, even with no signal. Handy for the vet in the pen.
 - [Cattle health sensing in an ear tag (in development)](https://headwayfence.com/ear-tag/health.html): Heart rate, blood oxygen and skin temperature sensing is in development on a newer Headway herd tag. What it is for, and what the app flags today.
-- [Grass and land pictures from the herd | Headway](https://headwayfence.com/ear-tag/wildlife.html): A Headway camera tag in development will take pictures of grass cover, bare ground and weeds as the herd grazes, paddock by paddock, season by season.
+- [Land, wildlife and predator alerts from the herd | Headway](https://headwayfence.com/ear-tag/wildlife.html): In development: Headway tags that picture grass cover and weeds and listen for birds, insects and predators as the herd grazes, paddock by paddock.
 
 ## The app
 

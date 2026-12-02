@@ -11,7 +11,7 @@
 - Fence: Sound first. A mild stimulus only as the last step, off until you turn it on
 - No signal: The herd's tags talk to each other. Each tag keeps its fence on its own
 - App: Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
-- In development: Health sensing and a camera tag, on a newer version of the tag
+- In development: Health and heat stress sensing, a camera tag, and listening for birds, insects and predators, on a newer version of the tag
 - Status: Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
 - Contact: hughheadwayag@gmail.com
 
@@ -108,7 +108,7 @@ We would rather be trusted than look finished. Here is what is built and what is
 Ear tags In testing. No tag has been on a cow yet. Not for sale.
 Ranch app In development. Screens on this site show demo data.
 Paddock planner Plans real paddocks from public map data, inside the app in development.
-Health sensing, camera tag In development, on a newer version of the tag.
+Health, heat stress, camera and listening In development, on a newer version of the tag.
 Patent Pending.
 Price Not set yet. We will say it plainly before the first sale.
 Questions
@@ -164,7 +164,7 @@ Animal welfare: the limits built into the tag
 The paddock planner
 How to choose a virtual fence
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Is virtual fencing humane? Our welfare rules | Headway
@@ -208,7 +208,7 @@ How a virtual fence works
 The calving board
 All questions
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Strip grazing cattle with a virtual fence | Headway
@@ -246,7 +246,7 @@ How many paddocks do you need?
 How many rest days does grass need?
 Keep-out zones
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Keep-out zones for cattle: creeks, yards, pivots | Headway
@@ -271,7 +271,7 @@ Read next
 How a virtual fence works
 Rotational grazing without inside fences
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## How to choose a virtual fence for cattle | Headway
@@ -316,7 +316,7 @@ Ear tag or collar?
 Our welfare rules
 All questions
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Ear tag or collar? Collarless virtual fencing | Headway
@@ -343,7 +343,7 @@ What the Headway tag does
 How to choose a virtual fence
 Charged by the sun
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Virtual fence ear tag for cattle, solar powered | Headway
@@ -395,7 +395,7 @@ Charged by the sun
 Works with no signal
 Our welfare rules
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Lightning alerts for cattle | Headway ear tags
@@ -415,7 +415,7 @@ Read next
 What the tag does
 Move and split the herd
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Solar ear tag for cattle, no batteries to change | Headway
@@ -439,7 +439,7 @@ Read next
 What the tag does
 Works with no signal
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Virtual fencing for cattle with no cell signal | Headway
@@ -466,7 +466,7 @@ Read next
 What the tag does
 How to choose a virtual fence
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Ranch app for grazing, herd and calving, no subscription
@@ -501,7 +501,7 @@ Made for the screen you can see.
 Big map on the computer, the same map on the tablet in the truck, quick jobs on the phone. Buttons big enough for gloves.
 The app also plans grazing for sheep, goats, pigs and chickens. Those animals need a real or portable fence. The tags are for cattle.
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Paddock planner app for rotational grazing | Headway
@@ -539,7 +539,7 @@ The season grazing plan
 Rest days for grass
 Keep-out zones
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Grazing plan app for the whole season | Headway
@@ -568,7 +568,7 @@ The paddock planner
 Rest days for grass
 Strip grazing
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Calving board app for beef herds | Headway
@@ -599,7 +599,7 @@ Read next
 Our welfare rules
 Herd records
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Ranch cash flow and money planning | Headway
@@ -626,7 +626,7 @@ Read next
 Farm tax drafts
 No subscription
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Farm tax forms drafted as you go | Headway
@@ -646,7 +646,7 @@ Read next
 Money and cash flow
 The ranch app
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## No subscription for the Headway ranch app
@@ -665,7 +665,7 @@ Your data is yours
 Export everything any time. We never sell or share it without your express permission.
 The tags run on a cost-effective subscription. The full license comes with the app at launch, and its terms decide.
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## About Headway Ag LLC | Virtual fencing for cattle
@@ -693,11 +693,11 @@ Power Charged by the sun. No batteries to change. Designed to last 15 years
 Fence Sound first. A mild stimulus only as the last step, off until you turn it on
 No signal The herd's tags talk to each other. Each tag keeps its fence on its own
 App Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
-In development Health sensing and a camera tag, on a newer version of the tag
+In development Health and heat stress sensing, a camera tag, and listening for birds, insects and predators, on a newer version of the tag
 Status Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
 Contact hughheadwayag@gmail.com
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Get in touch with Headway | Virtual fencing for cattle
@@ -770,7 +770,7 @@ Our welfare rules
 How to choose a virtual fence
 Grazing guides
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Privacy and cookie choice on headwayfence.com
@@ -820,7 +820,7 @@ Read next
 Our welfare rules
 Season grazing plan
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Automatic cattle weight records | Headway
@@ -844,7 +844,7 @@ An animal that stops gaining shows up first. That is often the first sign of tro
 Sell on time
 See which animals are at target weight.
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Tap a tag: cattle records in the field | Headway
@@ -861,7 +861,7 @@ Your vet sees the history before the needle goes in.
 Photo: BLM Oregon & Washington , Public domain , resized
 The app is in development. Screens show demo data.
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Cattle health sensing in an ear tag (in development)
@@ -871,13 +871,15 @@ URL: https://headwayfence.com/ear-tag/health.html
 Cattle health sensing in an ear tag (in development)
 Skip to the page
 Health sensing (in development)
-We are building heart rate, blood oxygen and skin temperature sensing into a newer version of the herd tag. It is in development. It is not in the tags being tested today.
+We are building heart rate, blood oxygen, skin temperature and heat stress sensing into a newer version of the herd tag. It is in development. It is not in the tags being tested today.
 Heart rate
 A heart rate that climbs or drops from that animal's normal can be an early sign of trouble.
 Skin temperature
 A way to spot a fever before the animal goes off its feed.
 Blood oxygen
 Another early sign when an animal is not right.
+Heat stress
+Know when the herd is getting too hot, so you can move them to shade or water.
 What the app flags now
 The app design already flags cattle that stop moving, go off alone or leave the place, from where they are.
 Your own alerts
@@ -889,21 +891,25 @@ Each animal has its own normal. The goal is to learn it and tell you when one an
 We will only say it works when it has worked on cattle.
 Photo: USDAgov , Public domain , resized
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Grass and land pictures from the herd | Headway
+## Land, wildlife and predator alerts from the herd | Headway
 
 URL: https://headwayfence.com/ear-tag/wildlife.html
 
-Grass and land pictures from the herd | Headway
+Land, wildlife and predator alerts from the herd | Headway
 Skip to the page
-Grass pictures from the herd (in development)
-Your herd walks every corner of your place. We are building a camera tag that takes pictures of the grass as they graze. It is in development.
+Land and wildlife from the herd (in development)
+Your herd walks every corner of your place. We are building tags that take pictures of the grass as they graze and listen for birds, insects and predators. It is in development.
 Grass cover
 Pictures of the ground as the herd grazes, so you can see cover and bare ground paddock by paddock.
 Weeds
 Spot a weed patch early and drop it on today's job list.
+Birds and insects
+The tags listen as the herd grazes. Bird song and insect sound show how much life your land holds.
+Predator alerts
+The tags listen for wolves, coyotes and dogs, and notice when the herd bunches up or runs. You get an alert with where it happened.
 Season by season
 A record of how each paddock changes, kept with your grazing plan.
 See your land change
@@ -911,7 +917,7 @@ Good grazing should bring more grass and less bare ground. The camera tag is mea
 Like the health sensing, it is in development and not in the tags being tested today.
 Photo: Scott Bauer, USDA Natural Resources Conservation Service , Public domain , resized
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## A rancher's day: save time on the ranch with Headway
@@ -950,7 +956,7 @@ The app is in development. Screens show demo data.
 Built on Holistic Management
 Your time, your money and your land are planned together. Every job is checked against what you want your life and your place to look like.
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Cattle health, breeding and lifetime records | Headway
@@ -981,7 +987,7 @@ Read next
 The calving board
 Tap a tag for the record
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Grazing guides for cattle ranchers | Headway
@@ -1004,7 +1010,7 @@ Why we write these
 Headway exists to make good grazing easier. The tag and the app are tools. The grazing is yours. These guides are the basics we build the planner on.
 Photo: USDA NRCS Texas , Public domain , resized
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Rotational grazing without inside fences | Headway
@@ -1041,7 +1047,7 @@ How many paddocks do you need?
 Rest days for grass
 The paddock planner
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## How many paddocks do you need for rotational grazing?
@@ -1069,7 +1075,7 @@ How many rest days does grass need?
 The paddock planner
 Strip grazing
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## How many rest days does pasture need? | Headway
@@ -1102,7 +1108,7 @@ How many paddocks do you need?
 Season grazing plan
 All grazing guides
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
 ## Ranch and virtual fencing words explained | Headway
@@ -1115,5 +1121,5 @@ Words we use
 Plain meanings for the words on this site and in the Headway app.
 Virtual fence A fence drawn on a map in an app and held by a tag on each animal, with sound first instead of wire and posts. Strip A smaller part of a paddock that a group grazes for a short time before moving on. Strip grazing Giving the herd a fresh strip of grass every day or two, with a back fence so grazed ground can rest. Group Cattle managed together, such as cows and calves or a group of steers. Some ranchers say mob. Paddock A fenced or virtually fenced area of pasture. Keep-out zone An area inside a paddock that cattle are kept out of, such as a creek bank or the yard. Rest period Days since a paddock was last grazed. Good rest lets grass grow back. Stocking rate How many animals the land carries. Grazing days How many days a strip or paddock can feed a group. Parcel line The legal outline of a piece of land in the county property records. Holistic Management A way of planning that looks at people, money and land together. Walk-over scale A scale in a lane, often on the way to water, that weighs each animal as it walks across. Daily gain How much weight an animal puts on each day. Withdrawal period Days after a treatment before an animal can be sold for meat or its milk used. Tone The sound a Headway tag plays as a cow walks toward the fence line. Most cattle learn to turn back on the tone. Mild stimulus The last step at the fence line, used only after the tones, only if you turned it on, with strict limits. Lead tag A tag in the other ear of a few animals in each group. It finds the herd on the map, sends news to the app and hears lightning.
 Want Headway on your place?
-Tell us about your place and we will keep you posted as the tags come along.
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
