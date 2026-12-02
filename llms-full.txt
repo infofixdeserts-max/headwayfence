@@ -385,9 +385,9 @@ In development: heart rate, blood oxygen and skin temperature on a newer version
 Phone tap
 Hold your phone to the tag to open that animal's record.
 Every angle
-Sun side, with the pod below.
+Front view, with the pod below.
 From the back.
-Straight down on the solar cells.
+Straight down on the one-piece solar window.
 Low angle. It sits close to the ear.
 How the Headway ear tag goes together, from our CAD model.
 Read next
@@ -428,11 +428,11 @@ A solar ear tag for cattle
 The tag charges itself in the sun. No batteries to change. Sealed, and designed to last 15 years.
 Headway ear tag, from our CAD model.
 Charged by the sun
-Three small solar cells on top keep a sealed cell inside topped up.
+Three small solar cells under one clear window keep a sealed cell inside topped up.
 No batteries to change
 Nothing to open, nothing to swap at the chute.
 Sealed
-Rain, mud and dust stay out.
+No open holes and rounded edges, so rain, mud and dust stay out and run off.
 Designed to last
 Made to stay in the ear for 15 years.
 Read next
