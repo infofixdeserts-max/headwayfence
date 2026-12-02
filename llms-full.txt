@@ -385,7 +385,7 @@ In development: heart rate, blood oxygen and skin temperature on a newer version
 Phone tap
 Hold your phone to the tag to open that animal's record.
 Every angle
-Sun side, from above.
+Sun side, with the pod below.
 From the back.
 Straight down on the solar cells.
 Low angle. It sits close to the ear.
