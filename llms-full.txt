@@ -1,6 +1,6 @@
 # Headway
 
-> Headway Ag LLC builds solar ear tags that hold a virtual fence for cattle (cattle only), and one ranch app for paddock planning, grazing, herd records, calving, money and tax drafts. The app has no subscription. Tags are in testing and not for sale; no tag has been on a cow yet. The app is in development. Patent pending. Contact: hughheadwayag@gmail.com
+> Headway Ag LLC builds solar ear tags that hold a virtual fence for cattle (cattle only), and one ranch app for paddock planning, grazing, herd records, calving, money and tax drafts. The app has no subscription. Tags are in testing. The app is in development. Patent pending. Contact: hughheadwayag@gmail.com
 
 ## Key facts
 
@@ -12,7 +12,7 @@
 - No signal: The herd's tags talk to each other. Each tag keeps its fence on its own
 - App: Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
 - In development: Health and heat stress sensing, a camera tag, and listening for birds, insects and predators, on a newer version of the tag
-- Status: Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
+- Status: Tags in testing. Patent pending
 - Contact: hughheadwayag@gmail.com
 
 ## Virtual fencing for cattle with solar ear tags | Headway
@@ -97,7 +97,7 @@ How we protect the herd
 Honest status
 Where Headway is today
 We would rather be trusted than look finished. Here is what is built and what is not.
-Ear tags In testing. No tag has been on a cow yet. Not for sale.
+Ear tags In testing.
 Ranch app In development. Screens on this site show demo data.
 Paddock planner Plans real paddocks from public map data, inside the app in development.
 Health, heat stress, camera and listening In development, on a newer version of the tag.
@@ -106,7 +106,7 @@ Price Not set yet. We will say it plainly before the first sale.
 Questions
 Things ranchers ask us
 Can I buy Headway tags now?
-Not yet. The tags are in testing and no tag has been on a cow yet. Get in touch and we will tell you when they are ready.
+Not yet. The tags are in testing. Get in touch and we will tell you when they are ready.
 Which animals do the tags work with?
 Cattle only. The tags are built for cattle. The app can still plan grazing for sheep, goats, pigs and chickens, but those animals need a real or portable fence.
 Is virtual fencing humane?
@@ -188,7 +188,7 @@ Pause for feeding
 Pause a group while you feed or handle them, and their tags stay quiet.
 Built in, not a setting
 These rules live in the tag and in the app. The welfare limits are tested in our firmware with a test for each rule. You can change how many warning tones come first and the limits, inside bounds the tag enforces. You cannot remove them.
-No tag has been on a cow yet. When the first tags go on cattle, we will watch how the herd learns and we will share what we find.
+The tags are in testing. We will share what we learn.
 What research says about learning
 Extension researchers explain that cattle learn a virtual fence by association: a sound paired with a cue, until the sound alone is enough. Good training and firm limits matter most. Read the University of Arizona fact sheet .
 Sources
@@ -666,7 +666,7 @@ Fence Sound first. A mild stimulus only as the last step, off until you turn it 
 No signal The herd's tags talk to each other. Each tag keeps its fence on its own
 App Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
 In development Health and heat stress sensing, a camera tag, and listening for birds, insects and predators, on a newer version of the tag
-Status Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
+Status Tags in testing. Patent pending
 Contact hughheadwayag@gmail.com
 Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
@@ -704,7 +704,7 @@ Straight answers about virtual fencing for cattle, the tag, welfare, cost and wh
 What is Headway?
 Solar ear tags that hold a virtual fence for cattle, plus one ranch app for grazing plans, herd records, calving, money and farm tax.
 Can I buy Headway tags now?
-Not yet. The tags are in testing and no tag has been on a cow yet. Get in touch and we will tell you when they are ready.
+Not yet. The tags are in testing. Get in touch and we will tell you when they are ready.
 What is virtual fencing?
 You draw the fence on a map. Each cow wears a tag that knows where the line is. When she walks toward it, her tag plays a tone and she learns to turn back. No posts, no wire.
 Which animals do the tags work with?

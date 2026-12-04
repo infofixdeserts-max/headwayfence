@@ -1,6 +1,6 @@
 # Headway
 
-> Headway Ag LLC builds solar ear tags that hold a virtual fence for cattle (cattle only), and one ranch app for paddock planning, grazing, herd records, calving, money and tax drafts. The app has no subscription. Tags are in testing and not for sale; no tag has been on a cow yet. The app is in development. Patent pending. Contact: hughheadwayag@gmail.com
+> Headway Ag LLC builds solar ear tags that hold a virtual fence for cattle (cattle only), and one ranch app for paddock planning, grazing, herd records, calving, money and tax drafts. The app has no subscription. Tags are in testing. The app is in development. Patent pending. Contact: hughheadwayag@gmail.com
 
 ## Key facts
 
@@ -12,7 +12,7 @@
 - No signal: The herd's tags talk to each other. Each tag keeps its fence on its own
 - App: Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts. No subscription
 - In development: Health and heat stress sensing, a camera tag, and listening for birds, insects and predators, on a newer version of the tag
-- Status: Tags in testing, not for sale. No tag has been on a cow yet. Patent pending
+- Status: Tags in testing. Patent pending
 - Contact: hughheadwayag@gmail.com
 
 ## Home
@@ -31,7 +31,7 @@
 
 ## The ear tag
 
-- [Virtual fence ear tag for cattle, solar powered | Headway](https://headwayfence.com/ear-tag/): A solar ear tag that holds a virtual fence for cattle and shows where every animal is. One part each side of the ear, no collar. In testing, not for sale yet.
+- [Virtual fence ear tag for cattle, solar powered | Headway](https://headwayfence.com/ear-tag/): A solar ear tag that holds a virtual fence for cattle and shows where every animal is. One part each side of the ear, no collar. In testing.
 - [Solar ear tag for cattle, no batteries to change | Headway](https://headwayfence.com/ear-tag/solar.html): Headway ear tags are charged by the sun, with no batteries to change and no charging station. Sealed against rain, mud and dust, designed to last 15 years.
 - [Virtual fencing for cattle with no cell signal | Headway](https://headwayfence.com/ear-tag/coverage.html): Ranches have dead spots. Headway tags keep the fence on their own and pass news along the herd, with no tower to build. The app tells you if a tag goes quiet.
 - [Lightning alerts for cattle | Headway ear tags](https://headwayfence.com/ear-tag/lightning.html): The Headway lead tag listens for lightning and warns you when a storm nears the herd, so one tap can move cattle off high ground or away from lone trees.
