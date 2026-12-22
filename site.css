@@ -141,6 +141,7 @@ header.top .btn{min-height:48px}
 /* page head on inner pages */
 .ph{background:var(--olive-tint);padding:0}
 .ph .wrap{padding-top:22px;padding-bottom:clamp(40px,5vw,72px)}
+.ph:not(.has) .wrap{padding-bottom:clamp(32px,3.4vw,48px)}
 .ph.has .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:0 clamp(32px,5vw,76px);align-items:center}
 .crumbs{grid-column:1/-1;font-size:16px;color:var(--gray);padding-bottom:clamp(22px,3vw,42px)}
 .crumbs a{color:var(--gray);display:inline-block;padding:4px 0}
@@ -343,5 +344,6 @@ body #seo-consent button{min-height:46px;font-size:16px;flex:1 1 40%}
   .facts4 b{font-size:22px}
   .facts4 span{font-size:17px;line-height:1.35;display:block;margin-top:4px}
 }
+@media (max-width:384px){header.top .logo img{height:34px}.menu-btn{padding:0 14px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{transform:none}@view-transition{navigation:none}}
 @media print{header.top,.sub,footer,.cta,#seo-consent{display:none!important}}
