@@ -1,38 +1,53 @@
-/* Home page hero: a herd grazes, one cow walks to the virtual line, hears the tone and turns back. Plain motion, no effects. */
+/* The fence map: a herd grazes, one cow walks to the virtual line, hears the tone and turns back.
+   Runs only while it is on screen, and the button stops it. */
 (function () {
-  var herd = document.getElementById("herd"), cue = document.getElementById("cue"), cap = document.getElementById("cap");
-  if (!herd || !cue || !cap) return;
-  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var NS = "http://www.w3.org/2000/svg", cows = [];
-  for (var i = 0; i < 18; i++) {
-    var c = document.createElementNS(NS, "circle");
-    c.setAttribute("r", 6);
-    c.setAttribute("fill", i ? "#1D2214" : "#8B3A22");
-    herd.appendChild(c);
-    var x = 170 + Math.random() * 120, y = 150 + Math.random() * 110;
-    cows.push({ el: c, x: x, y: y, tx: x, ty: y });
-  }
-  var w = cows[0];
+  var stage = document.querySelector(".stage"), herd = document.getElementById("herd"), cue = document.getElementById("cue"), cap = document.getElementById("cap"), btn = document.getElementById("stage-btn");
+  if (!stage || !herd || !cue || !cap || !btn) return;
+  var NS = "http://www.w3.org/2000/svg", cows = [], LEN = 15;
   var lines = ["Draw the line in the app. Every tag gets it.", "One animal walks toward the line.", "Its tag plays a tone. It stops.", "It turns back. The tone was enough."];
-  var t0 = performance.now();
-  function place() { cows.forEach(function (c) { c.el.setAttribute("cx", c.x.toFixed(1)); c.el.setAttribute("cy", c.y.toFixed(1)); }); }
-  function frame(now) {
-    var t = ((now - t0) / 1000) % 14, p, s;
-    for (var i = 1; i < cows.length; i++) {
-      var c = cows[i];
-      if (Math.hypot(c.tx - c.x, c.ty - c.y) < 1 && Math.random() < 0.02) { c.tx = 170 + Math.random() * 120; c.ty = 150 + Math.random() * 110; }
-      c.x += (c.tx - c.x) * 0.01; c.y += (c.ty - c.y) * 0.01;
-    }
-    if (t < 3) { p = 0; s = 0; } else if (t < 7) { p = (t - 3) / 4; s = 1; } else if (t < 9) { p = 1; s = 2; } else { p = 1 - Math.min(1, (t - 9) / 4); s = 3; }
+  function spot() { return { x: 285 + Math.random() * 130, y: 125 + Math.random() * 175 }; }
+  for (var i = 0; i < 20; i++) {
+    var c = document.createElementNS(NS, "circle"), s = spot(), g = spot();
+    c.setAttribute("r", i ? 7 : 10);
+    c.setAttribute("fill", i ? "#FFFFFF" : "#8B3A22");
+    c.setAttribute("stroke", i ? "#1D2214" : "#FFFFFF");
+    c.setAttribute("stroke-width", i ? 2 : 4);
+    cows.push({ el: c, x: s.x, y: s.y, tx: g.x, ty: g.y });
+  }
+  for (i = cows.length - 1; i >= 0; i--) herd.appendChild(cows[i].el);
+  var w = cows[0], clock = 0, last = 0, on = false, seen = false, raf = 0;
+  function draw() {
+    var t = clock % LEN, p, s, i, c;
+    if (t < 3) { p = 0; s = 0; } else if (t < 7) { p = (t - 3) / 4; s = 1; } else if (t < 9.5) { p = 1; s = 2; } else { p = 1 - Math.min(1, (t - 9.5) / 4); s = 3; }
     var e = p * p * (3 - 2 * p);
-    w.x = 260 + e * 125; w.y = 220 - e * 20;
+    w.x = 400 + e * 78; w.y = 235 - e * 22;
     if (s === 2) {
-      var k = (t - 7) / 2, r = 8 + ((k * 3) % 1) * 30;
-      cue.setAttribute("cx", w.x); cue.setAttribute("cy", w.y); cue.setAttribute("r", r); cue.setAttribute("opacity", 1 - ((k * 3) % 1));
+      var k = ((t - 7) / 2.5 * 3) % 1;
+      cue.setAttribute("cx", w.x); cue.setAttribute("cy", w.y); cue.setAttribute("r", 12 + k * 46); cue.setAttribute("opacity", 1 - k);
     } else cue.setAttribute("opacity", 0);
     if (cap.getAttribute("data-s") !== String(s)) { cap.setAttribute("data-s", s); cap.textContent = lines[s]; }
-    place();
-    requestAnimationFrame(frame);
+    for (i = 0; i < cows.length; i++) { c = cows[i]; c.el.setAttribute("cx", c.x.toFixed(1)); c.el.setAttribute("cy", c.y.toFixed(1)); }
   }
-  if (still) place(); else requestAnimationFrame(frame);
+  function frame(now) {
+    var dt = Math.min(0.05, (now - last) / 1000), i, c, d, g;
+    last = now; clock += dt;
+    for (i = 1; i < cows.length; i++) {
+      c = cows[i]; d = Math.hypot(c.tx - c.x, c.ty - c.y);
+      if (d < 2) { if (Math.random() < 0.01) { g = spot(); c.tx = g.x; c.ty = g.y; } }
+      else { c.x += (c.tx - c.x) / d * 7 * dt; c.y += (c.ty - c.y) / d * 7 * dt; }
+    }
+    draw();
+    raf = requestAnimationFrame(frame);
+  }
+  function sync() {
+    cancelAnimationFrame(raf);
+    if (on && seen) { last = performance.now(); raf = requestAnimationFrame(frame); }
+    btn.textContent = on ? "Pause" : "Play";
+  }
+  on = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  btn.hidden = false;
+  btn.addEventListener("click", function () { on = !on; sync(); });
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; sync(); }).observe(stage);
+  else seen = true;
+  draw(); sync();
 })();
