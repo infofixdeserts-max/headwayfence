@@ -1024,6 +1024,9 @@ There is a simple rule. Most extension guides teach the same one.
 Paddocks = (rest days divided by grazing days) + 1
 You add one because the herd is grazing one paddock while the others rest. WVU Extension gives this worked example: 2 days in each paddock and 42 days of rest is 42 divided by 2, plus 1, which is 22 paddocks.
 Another common setup from WSU Extension is 1 to 2 days of grazing with 20 to 30 days of rest. A less intensive system grazes 5 to 10 days with the same rest.
+Try your own numbers
+Rest days Days in each paddock
+22 paddocks
 How big should each paddock be?
 WVU Extension sizes a paddock from the grass the herd eats each day, times the number of head, times the days in the paddock, divided by the grass available per acre. Thin grass means a bigger paddock.
 The Headway paddock planner does these sums for you. It can split by size, or by grass so a paddock with thin grass is bigger.
