@@ -22,13 +22,14 @@ URL: https://headwayfence.com/
 
 Virtual fencing for cattle and livestock | Headway
 Skip to the page
-Virtual fencing for livestock, and the whole ranch in one system.
-Draw the fence on a map. Solar ear tags hold it with sound and tell you where the herd is. One app plans the grazing, keeps the records and drafts the paperwork.
+The whole ranch in one place.
+Your people, your ecology and your land together, with virtual fencing for livestock and biological and health monitoring. Draw a fence on the map, solar ear tags keep the herd inside it, and one app runs the rest.
 Tell us about your place See the whole system
+Tags are in testing. Health and biological monitoring are in development.
 Livestock Beef, dairy, sheep, goats and pigs.
 Ear tag No collar to fit or refit.
-Sun No batteries to change.
-No bars The fence still holds.
+Solar No batteries to change.
+No cell signal The fence still holds.
 One system, from your kitchen table to the herd.
 Pick something that happens and follow it through.
 You move the fence An animal stops moving Lightning comes close There is no signal
@@ -43,9 +44,21 @@ On every animal. Knows where the line is, plays the tone and holds the fence on 
 Your animals
 They hear the tone at the line and learn to turn back to fresh grass.
 What each part does
+See what every animal is doing.
+Grazing, walking, resting or chewing cud, and which way it is headed. Turn on the heat map to see where the herd spent its day.
+Heat map Little time Most time
+Cattle Sheep Goats Pigs
+9:44 am Play the day
+6 am 8 pm
+Grazing 0 Walking 0 Resting 0 Chewing cud 0
+Tap an animal on the map.
+Fence tag: in testing, for beef and dairy.
+This map needs scripts turned on. It shows each animal grazing, walking, resting or chewing cud, and a heat map of where the herd spent its day.
+Example herd on a real aerial photo. Yellow arrows show which way an animal is walking. The smaller animals are the young. The dashed line is the virtual fence.
+See the ranch app
 Three steps from wire to a line on a map.
 Draw the line in the app. Every tag gets it. Pause
-Red dot: one cow. White dots: the rest of the herd. Dashed line: the virtual fence.
+Watch the red-brown cow. The dashed line is the virtual fence.
 1 Tag the herd
 The tag goes in the ear like the tags you use now. One part sits on each side of the ear, joined by a pin. No collar to fit.
 2 Plan the paddocks
@@ -56,14 +69,15 @@ More on how a virtual fence works
 The whole ranch in one app.
 On the computer in the house, the tablet in the truck and the phone in your pocket. No everyday job takes more than 3 taps.
 Map Alerts Grass Calving Money Herd
-Every animal on one map, with the ones that need you counted first.
+Every animal on one map, with the ones that need you at the top.
 Not moving, off alone, or out of the place. The most urgent is at the top.
 How long each paddock will last, coloured on the map, so you can see the next move coming.
 Who is due and who to watch, with a phone view that points the way to her.
 Plan the year, then see where the money really goes. Each entry is already on the right line for tax time.
 Every animal from birth: family, treatments, weights and moves.
 See the ranch app
-Your paddocks, drawn for you.
+Your paddocks
+Livestock in the right place, at the right times, for the right reason, with the right behavior.
 Tell it your herd, your grazing days and your rest days. It splits the place into even paddocks and numbers them in grazing order.
 Works around ponds, creeks, roads and buildings, with no grass left out of a paddock.
 Click your place and it pulls your parcel line from free public county records where they exist.
@@ -291,7 +305,7 @@ How cattle learn it
 Cattle learn to link the tone with the line. Extension researchers describe this as learning by association: the sound comes first, then a cue if the animal keeps going, until the sound alone is enough. Training takes a few days of patience in a small paddock with a real fence behind it.
 Read the details in the University of Arizona fact sheet on virtual fence training and welfare .
 Draw the line in the app. Every tag gets it. Pause
-Red dot: one cow. White dots: the rest of the herd. Dashed line: the virtual fence.
+Watch the red-brown cow. The dashed line is the virtual fence.
 Fence anything in or out.
 Grazing strips, creek banks, water points and pivot towers, all from the map. Choosing where cattle graze, and for how long, builds better soil and better grass.
 A virtual fence is a management tool. It does not replace your boundary and road fences.
@@ -607,6 +621,17 @@ Ranch app for grazing, herd and calving, no subscription
 Skip to the page
 The Headway ranch app
 Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts in one place. No subscription. Best on a computer or tablet, and it works on your phone. In development now.
+Heat map Little time Most time
+Cattle Sheep Goats Pigs
+9:44 am Play the day
+6 am 8 pm
+Grazing 0 Walking 0 Resting 0 Chewing cud 0
+Tap an animal on the map.
+Fence tag: in testing, for beef and dairy.
+This map needs scripts turned on. It shows each animal grazing, walking, resting or chewing cud, and a heat map of where the herd spent its day.
+Example herd on a real aerial photo. Yellow arrows show which way an animal is walking. The smaller animals are the young. The dashed line is the virtual fence.
+The map you open every morning
+Every animal on one map, with the ones that need you at the top.
 Paddock planner
 Even paddocks around ponds, creeks, roads and buildings, in grazing order. Change any of them by hand.
 How the paddock planner works
