@@ -47,18 +47,19 @@ What each part does
 See what every animal is doing.
 Grazing, walking, resting or chewing cud, and which way it is headed. Turn on the heat map to see where the herd spent its day.
 Heat map Little time Most time
-Cattle Sheep Goats Pigs
-9:44 am Play the day
+Beef Dairy Sheep Goats Pigs
+8:54 am Play the day
 6 am 8 pm
+The virtual fence holds them on today's strip.
 Grazing 0 Walking 0 Resting 0 Chewing cud 0
 Tap an animal on the map.
 Fence tag: in testing, for beef and dairy.
 This map needs scripts turned on. It shows each animal grazing, walking, resting or chewing cud, and a heat map of where the herd spent its day.
-Example herd on a real aerial photo. Yellow arrows show which way an animal is walking. The smaller animals are the young. The dashed line is the virtual fence.
+Example herd on a real farm photo. White lines are the hedges and lanes that are there. The dashed line is the virtual fence. Photo: Kentucky state imagery, public.
 See the ranch app
 Three steps from wire to a line on a map.
 Draw the line in the app. Every tag gets it. Pause
-Watch the red-brown cow. The dashed line is the virtual fence.
+Watch the red cow. The dashed line is the virtual fence.
 1 Tag the herd
 The tag goes in the ear like the tags you use now. One part sits on each side of the ear, joined by a pin. No collar to fit.
 2 Plan the paddocks
@@ -311,7 +312,7 @@ Draw a paddock, a strip or a keep-out zone. It goes to every device in the group
 As a cow walks toward the line, hers plays a tone. With practice, cattle turn away on the tone alone .
 If she keeps going, the tone gets stronger. With Headway, the mild stimulus is the last step, and it stays off until you turn it on.
 Draw the line in the app. Every tag gets it. Pause
-Watch the red-brown cow. The dashed line is the virtual fence.
+Watch the red cow. The dashed line is the virtual fence.
 How long does it take to train cattle?
 Plan on a few days to two weeks. In one small trial cattle learned to turn at the tone within a few days . In three Nebraska studies they were trained for 10 days to 2 weeks first. Start with the virtual line along a real fence , so the animals can see what the tone means. Some learn faster: one breed adapted sooner in a USDA study, though all of the cattle learned .
 Does virtual fencing work?
@@ -678,14 +679,15 @@ Skip to the page
 The Headway ranch app
 Paddock planner, grazing plan, herd records, calving board, money and farm tax drafts in one place. No subscription. Best on a computer or tablet, and it works on your phone. In development now.
 Heat map Little time Most time
-Cattle Sheep Goats Pigs
-9:44 am Play the day
+Beef Dairy Sheep Goats Pigs
+8:54 am Play the day
 6 am 8 pm
+The virtual fence holds them on today's strip.
 Grazing 0 Walking 0 Resting 0 Chewing cud 0
 Tap an animal on the map.
 Fence tag: in testing, for beef and dairy.
 This map needs scripts turned on. It shows each animal grazing, walking, resting or chewing cud, and a heat map of where the herd spent its day.
-Example herd on a real aerial photo. Yellow arrows show which way an animal is walking. The smaller animals are the young. The dashed line is the virtual fence.
+Example herd on a real farm photo. White lines are the hedges and lanes that are there. The dashed line is the virtual fence. Photo: Kentucky state imagery, public.
 The map you open every morning
 Every animal on one map, with the ones that need you at the top.
 Paddock planner
