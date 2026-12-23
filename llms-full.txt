@@ -72,7 +72,7 @@ On the computer in the house, the tablet in the truck and the phone in your pock
 Map Alerts Grass Calving Money Herd
 Every animal on one map, with the ones that need you at the top.
 Not moving, off alone, or out of the place. The most urgent is at the top.
-How long each paddock will last, coloured on the map, so you can see the next move coming.
+How long each paddock will last, colored on the map, so you can see the next move coming.
 Who is due and who to watch, with a phone view that points the way to her.
 Plan the year, then see where the money really goes. Each entry is already on the right line for tax time.
 Every animal from birth: family, treatments, weights and moves.
@@ -424,7 +424,7 @@ Each group gets its own fence.
 Undo
 Moved the wrong group? Undo it.
 See how long the grass will last
-Each paddock is coloured by the days of grass left in it.
+Each paddock is colored by the days of grass left in it.
 Sources
 Ohio State University Beef Team: Getting the Most out of Stockpiled Grass
 USDA NRCS: Pasture Management System Layout
@@ -690,6 +690,8 @@ This map needs scripts turned on. It shows each animal grazing, walking, resting
 Example herd on a real farm photo. White lines are the hedges and lanes that are there. The dashed line is the virtual fence. Photo: Kentucky state imagery, public.
 The map you open every morning
 Every animal on one map, with the ones that need you at the top.
+Where they spend their time
+Press Heat map to see where the herd has been today, this week or this month. It shows the ground they use too hard and the grass they walk past.
 Paddock planner
 Even paddocks around ponds, creeks, roads and buildings, in grazing order. Change any of them by hand.
 How the paddock planner works
