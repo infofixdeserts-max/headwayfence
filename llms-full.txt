@@ -155,8 +155,11 @@ Patent Pending.
 Price Not set yet. We will say it plainly before the first sale.
 Things ranchers ask us
 All questions
+What virtual fencing costs
+Help paying for it
+Sheep and goats
 Can I buy Headway tags now?
-Not yet. The tags are in testing. Get in touch and we will tell you when they are ready.
+Not yet. The tags are in testing, and none has been on an animal yet. Get in touch and we will tell you when they are ready.
 Which animals is Headway for?
 Livestock: beef cattle, dairy cows, sheep, goats and pigs. The app plans grazing and keeps records for all of them. The ear tag in testing now is cattle size, for beef and dairy. We have not tested the fence on sheep, goats or pigs yet, so keep them behind a real or portable fence for now.
 What do I need to run it?
@@ -166,9 +169,9 @@ We built it so sound does the work. The tag plays a tone first. A mild stimulus 
 Why an ear tag and not a collar?
 Cattle already wear ear tags and you already know how to put one in. There is no collar to fit, refit as they grow, stretch or catch on a fence.
 Does it work with no cell signal?
-Yes. The tags in a herd talk to each other, and each tag keeps its fence on its own, so the fence holds where your phone has no bars.
+The fence is built to. Each tag stores its own line, so it can hold where your phone has no bars. The live map needs phone signal somewhere the group walks, because the lead tag sends the news from there.
 What does it cost?
-The app has no subscription. The tags run on a cost-effective subscription. Prices come before the first sale.
+The price is not set yet. The app has no subscription. The tags will run on a subscription. We will publish the full price before the first sale. For other systems, University of Arizona economists estimate about $175 to $400 per cow in the first year, then $80 to $130 a year.
 Tell us about your place.
 Our first ranches are already lined up. Write and tell us about your ground, your animals and your weather. We read every message.
 Get in touch Questions
@@ -239,11 +242,11 @@ Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Headway for beef, dairy, sheep, goats and pigs
+## Virtual fence by animal: cattle, sheep, goats and pigs
 
 URL: https://headwayfence.com/livestock.html
 
-Headway for beef, dairy, sheep, goats and pigs
+Virtual fence by animal: cattle, sheep, goats and pigs
 Skip to the page
 Which animals is Headway for?
 Beef cattle, dairy cows, sheep, goats and pigs share one app. The fence tag we are testing is cattle size.
@@ -279,6 +282,13 @@ Strip grazing
 Sheep, goats and pigs
 The app keeps each kind apart, with its own words, due dates and weaning age. You can run a mixed place in one account, and change the numbers to suit your own stock.
 A smaller animal has a smaller ear. The tag we are testing is cattle size, and we have not tested the fence on sheep, goats or pigs. Until we have, keep them behind a real or portable fence. The app still plans their moves.
+What about horses?
+We do not make a horse tag. Research found that a sound alone did little to hold horses , and USDA's Grassland CRP rules leave out horses, donkeys and mules . Use a real fence.
+And pigs?
+The same rules leave out pigs, because they need different training . The Headway app is being built for pigs. The fence is not tested on them.
+Sources
+Animals (MDPI), peer reviewed, 2022
+USDA Farm Service Agency, 2026
 Read next
 The whole system
 Herd records
@@ -287,44 +297,63 @@ Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## How virtual fencing for cattle works | Headway
+## What is virtual fencing for cattle and how it works
 
 URL: https://headwayfence.com/virtual-fencing/
 
-How virtual fencing for cattle works | Headway
+What is virtual fencing for cattle and how it works
 Skip to the page
-How virtual fencing for cattle works
-Draw the line on a map. The tags hold it. A tone warns first.
-1 Draw it
-Draw a paddock, a strip or a keep-out zone on the map, or let the planner draw the paddocks. It goes to every tag in the group.
-2 Warn it
-As a cow walks toward the line, her tag plays a tone. Most cattle learn to turn back right there.
-3 Hold it
-If she keeps going, the tone gets stronger. A mild stimulus is the last step, only if you turned it on, with strict limits.
-How cattle learn it
-Cattle learn to link the tone with the line. Extension researchers describe this as learning by association: the sound comes first, then a cue if the animal keeps going, until the sound alone is enough. Training takes a few days of patience in a small paddock with a real fence behind it.
-Read the details in the University of Arizona fact sheet on virtual fence training and welfare .
+What is virtual fencing and how does it work?
+It is a fence you draw on a map, held by a device on each animal. The animal hears a tone near the line and learns to turn back. A mild stimulus follows only if it keeps going.
+Written by Headway Ag LLC . We are building a virtual fence ear tag, so check the sources too.
+Draw it, warn, hold
+Draw a paddock, a strip or a keep-out zone. It goes to every device in the group.
+As a cow walks toward the line, hers plays a tone. With practice, cattle turn away on the tone alone .
+If she keeps going, the tone gets stronger. With Headway, the mild stimulus is the last step, and it stays off until you turn it on.
 Draw the line in the app. Every tag gets it. Pause
 Watch the red-brown cow. The dashed line is the virtual fence.
-Fence anything in or out.
-Grazing strips, creek banks, water points and pivot towers, all from the map. Choosing where cattle graze, and for how long, builds better soil and better grass.
-A virtual fence is a management tool. It does not replace your boundary and road fences.
+How long does it take to train cattle?
+Plan on a few days to two weeks. In one small trial cattle learned to turn at the tone within a few days . In three Nebraska studies they were trained for 10 days to 2 weeks first. Start with the virtual line along a real fence , so the animals can see what the tone means. Some learn faster: one breed adapted sooner in a USDA study, though all of the cattle learned .
+Does virtual fencing work?
+For trained cattle, mostly yes. These are results from collar systems, not from Headway.
+Who tested it What they found
+Nebraska Extension, strip grazing Cattle were inside their area 99.2 percent of the time
+North Dakota State University 80 to 99 percent effective, depending on the grazing and the animals
+USDA, burned ground in Oregon Cows ate less than 3 percent of the grass they were kept off
+USDA NRCS It will not hold every animal all of the time
+Where lines go wrong
+Corners and lines across a road can send cattle the wrong way.
+A point marked with a phone can be about 33 feet off . Leave room near a road or a creek.
+It does not replace your perimeter fence .
+What if there is no signal?
+Systems get news out by a base station, the phone network or satellite . The line itself is stored on the animal, so it can hold while the signal is gone. More on poor signal .
+Where Headway stands
+Headway is an ear tag, not a collar, and it is still in testing. No tag has been on an animal yet. We will share the results when it has.
 Sources
-University of Arizona Extension: Foundations of Virtual Fencing, Training and Animal Welfare
-Nebraska Extension: What Virtual Fencing System Makes Sense for You?
+University of Arizona Cooperative Extension, 2024
+Animals (MDPI), peer reviewed, 2017
+Nebraska Extension (UNL Beef), 2026
+USDA Agricultural Research Service, 2025
+NDSU Extension, 2026
+USDA Climate Hubs, 2020
+USDA NRCS, 2024
+University of Arizona Cooperative Extension, 2024
+University of Arizona Cooperative Extension, 2024
+Nebraska Extension (UNL Beef), 2026
 Read next
-Animal welfare: the limits built into the tag
-The paddock planner
-How to choose a virtual fence
+What virtual fencing costs
+Ear tag or collar?
+Animal welfare
+Sheep and goats
 Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Is virtual fencing humane? Our welfare rules | Headway
+## Is virtual fencing humane and legal? What to know
 
 URL: https://headwayfence.com/virtual-fencing/welfare.html
 
-Is virtual fencing humane? Our welfare rules | Headway
+Is virtual fencing humane and legal? What to know
 Skip to the page
 Animal welfare: sound first, every time
 Is virtual fencing humane? We think it can be, when the limits are built into the tag and cannot be switched off. Here are ours.
@@ -355,6 +384,11 @@ What research says about learning
 Extension researchers explain that cattle learn a virtual fence by association: a sound paired with a cue, until the sound alone is enough. Good training and firm limits matter most. Read the University of Arizona fact sheet .
 Sources
 University of Arizona Extension: Foundations of Virtual Fencing, Training and Animal Welfare
+Is virtual fencing legal?
+It depends on where you live, and rules change. South Australia approves it for cattle only . In Victoria, only approved systems can be used on cattle . In the United States, check your state's rules on boundary fences. We do not suggest a virtual fence as a boundary fence anywhere.
+Sources
+Government of South Australia, 2026
+Agriculture Victoria, 2026
 Read next
 How a virtual fence works
 The calving board
@@ -434,13 +468,13 @@ Skip to the page
 How to choose a virtual fence for cattle
 Questions to ask any company before you buy, and how Headway answers them.
 What does it cost each year?
-Ask for the tag price, any yearly fee per head, and what else you have to buy. Headway: the app has no subscription. The tags run on a cost-effective subscription. Prices come before the first sale.
+Ask for the tag price, any yearly fee per head, and what else you have to buy. Headway: the app has no subscription. The tags will run on one, and the price is not set yet.
 Do I need a base station or tower?
 Some systems need one on your place, some use the phone network, some use satellites. Headway: the herd's tags talk to each other and each tag keeps its fence on its own.
 Collar or ear tag?
 Collars have room for bigger parts but need fitting and refitting. Ear tags go in like the tags you use now. Headway is an ear tag.
 Does it work with no cell signal?
-Ask what happens to the fence when the signal drops. Headway: the fence holds.
+Ask what happens to the fence when the signal drops. Headway: each tag stores its own line, so it is built to hold. The live map waits for signal.
 Can I keep cattle off a creek or the yard?
 Ask how many keep-out zones you get. Headway: as many as you need.
 Can I turn it off while I feed?
@@ -470,37 +504,45 @@ Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Ear tag or collar? Collarless virtual fencing | Headway
+## Virtual fence ear tag or collar: the honest trade
 
 URL: https://headwayfence.com/virtual-fencing/ear-tag-or-collar.html
 
-Ear tag or collar? Collarless virtual fencing | Headway
+Virtual fence ear tag or collar: the honest trade
 Skip to the page
-Ear tag or collar? Collarless virtual fencing
-Most virtual fences so far ride on a neck collar. Headway is an ear tag. Here is the honest trade.
-Collar
-Room for a big battery and big parts. It has to be fitted to each animal and refitted as young cattle grow. A loose collar can slip or catch, and a tight one rubs.
-Ear tag
-Goes in with a tagger, the way cattle are tagged now. Nothing to refit as the animal grows. Less room inside, so it has to be small and light, and it has to make its own power.
-Why we chose the ear
-Ranchers already tag every calf. A fence that rides on a tag you know is one less job. The catch is size and weight: University of Idaho research found virtual fence ear tags for cattle must be light and small. So we split ours in two: the solar tag on one side of the ear and a pod on the other, joined by a pin.
-The weight is not final yet. We will publish it before the first sale.
+Virtual fence: ear tag or collar?
+Collars have room for big batteries, and most systems sold today use them. Ear tags go in like the tags you already use and never need refitting, but they must stay small and light.
+Written by Headway Ag LLC . We are building a virtual fence ear tag, so check the sources too.
+Side by side
+Question Collar Ear tag
+Fit Fitted to each neck, then checked Goes in with a tagger
+Growing animals Has to be let out as they grow Nothing to refit
+Room for power Big battery Small, so it has to charge itself
+Weight Carried on the neck Carried on the ear, so every gram counts
+What can go wrong Can slip, rub or catch Can tear out or slow healing if it is too heavy
+On sale now Yes, from several companies Headway is not on sale yet
+Why weight matters
+University of Idaho researchers found that added weight affects how the ear heals, moves and sits , and that a light tag with time to heal can work. An ordinary ear tag weighs 20 to 40 grams .
+Our current design is heavier than that. It splits the weight across both sides of the ear, with the solar part on one side and the pod on the other. We will publish the weight before the first sale.
+What about calves?
+Extension advice is not to put collars on calves under about 500 pounds , because they outgrow the fit. An ear tag does not have that problem, but a calf has a small ear. With Headway, calves under 6 months get tones only.
 Sources
-University of Idaho: Virtual fence ear tags for cattle must be light and small
-Nebraska Extension: What Virtual Fencing System Makes Sense for You?
+Translational Animal Science, University of Idaho, 2025
+Frontiers in Animal Science, peer reviewed, 2025
+NDSU Extension, 2026
 Read next
 What the Headway tag does
+What virtual fencing costs
 How to choose a virtual fence
-Charged by the sun
 Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Virtual fence ear tag for cattle, solar powered | Headway
+## Solar ear tag for cattle: virtual fence and tracking
 
 URL: https://headwayfence.com/ear-tag/
 
-Virtual fence ear tag for cattle, solar powered | Headway
+Solar ear tag for cattle: virtual fence and tracking
 Skip to the page
 The Headway virtual fence ear tag
 A solar ear tag that holds a virtual fence for cattle and tells you where every animal is. You hear about it when it matters.
@@ -536,6 +578,10 @@ Hold your phone to the tag to open that animal's record.
 Every angle
 How it goes together
 The solar tag sits on one side of the ear and the pod on the other, joined by pins. It is sealed, with nothing to open.
+Is it a GPS ear tag?
+Partly. The lead tag, worn by a few animals in each group, uses GPS. The herd tags work out where they are from the lead tags near them.
+Has it been on cattle yet?
+No. The tag is in testing and is not on sale. The pictures of the tag are made from our own design, and the tags in our cattle photos were added to show how they would sit.
 Read next
 Charged by the sun
 Works with no signal
@@ -586,27 +632,37 @@ Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Virtual fencing for cattle with no cell signal | Headway
+## Virtual fence with no cell service: how it works
 
 URL: https://headwayfence.com/ear-tag/coverage.html
 
-Virtual fencing for cattle with no cell signal | Headway
+Virtual fence with no cell service: how it works
 Skip to the page
-Virtual fencing with no cell signal
-Ranches have dead spots. The tags keep working in them.
-The fence holds
-Each tag keeps its fence on its own. It does not need a signal to know where the line is.
-The herd talks
-Tags pass news along the herd to the lead tag, so news gets out from where your phone has no bars.
-The plan runs
-Planned moves happen on time, with or without signal.
-The app keeps going
-The app works with no signal and catches up when it can.
-You are told
-If a tag has not checked in for a day, the app tells you.
-No tower to build
-There is no base station to put up on your place.
+Does virtual fencing work with no cell service?
+The line can still hold, because each animal carries its own copy of the fence. What has to wait is the live map and any new move.
+Written by Headway Ag LLC . We are building a virtual fence ear tag, so check the sources too.
+What works and what waits
+With no signal Headway is built to
+The fence Keep holding. Each tag stores its own line
+Planned moves Run on time
+The app Keep working, and catch up later
+Live map Wait until news gets out
+A new line you just drew Wait until the tags hear it
+A tag that goes quiet for a day Tell you
+You need signal somewhere
+Headway has no tower or base station. Tags pass news along the herd to a lead tag, and the lead tag uses the phone network. So the group has to walk through phone signal somewhere on your place. If there is none anywhere, the map cannot update.
+How other systems do it
+They use a base station, the phone network or satellite . One base station covers about 2 to 3 miles around it on flat, open ground . Collars can keep working without a constant connection , though some do so only for a set time .
+Check your place before you buy
+Walk or drive the ground and mark where your phone gets bars.
+Mark where the herd goes each day, such as water and shade. One spot with signal there helps a lot.
+A dead phone does not always mean a dead spot. Fence devices often stay connected where calls fail .
+Ask any company how long its fence holds with no signal at all.
+Sources
+Nebraska Extension (UNL Beef), 2026
+NDSU Extension, 2026
 Read next
+How the whole system fits
 What the tag does
 How to choose a virtual fence
 Want Headway on your place?
@@ -660,11 +716,11 @@ Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
 
-## Paddock planner app for rotational grazing | Headway
+## Rotational grazing planner: paddocks and rest days
 
 URL: https://headwayfence.com/software/planner.html
 
-Paddock planner app for rotational grazing | Headway
+Rotational grazing planner: paddocks and rest days
 Skip to the page
 Paddock planner: even paddocks, drawn for you
 Most of the work in rotational grazing is planning the paddocks. Headway draws them for you and leaves you in charge.
@@ -685,6 +741,14 @@ Tells you plainly when the numbers do not add up, like too little grass for the 
 The sums behind it
 The planner uses the same rule extension guides teach: paddocks needed equals rest days divided by grazing days, plus one. How many paddocks do you need?
 It plans for cattle, sheep, goats and pigs. The fence tag in testing now is cattle size. Which animals Headway is for .
+How long should grass rest?
+It changes with the season. West Virginia University says grass and clover need about 21 days in spring and 42 in midsummer . Keep water close too: NRCS says under 800 feet for beef cattle and most grazing animals .
+What a heat map can tell you
+It shows where animals spend the most time . A busy spot does not always mean more grass was eaten there . It may be shade or water. Use it to see which ground they skip.
+Sources
+West Virginia University Extension, 2014
+USDA NRCS, 2022
+NDSU Extension, 2026
 Read next
 The season grazing plan
 Rest days for grass
@@ -713,6 +777,11 @@ Grazing days
 How long each paddock or strip will last.
 Rest
 Days since each paddock was grazed.
+See where the herd really grazed
+A heat map shows where animals spend the most time . Ranchers use them to ease off ground that is grazed too hard and draw cattle to ground they skip . Try one on our example herd .
+Sources
+NDSU Extension, 2026
+Nebraska Extension (UNL Beef), 2026
 Read next
 The paddock planner
 Rest days for grass
@@ -814,7 +883,7 @@ Owned by Headway
 No copying, reselling or rebuilding it.
 Your data is yours
 Export everything any time. We never sell or share it without your express permission.
-The tags run on a cost-effective subscription. The full license comes with the app at launch, and its terms decide.
+The tags will run on a subscription, and the price is not set yet. The full license comes with the app at launch, and its terms decide.
 Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
@@ -884,7 +953,7 @@ Straight answers about virtual fencing for cattle, the tag, welfare, cost and wh
 What is Headway?
 One system for livestock: solar ear tags that hold a virtual fence, plus one ranch app for grazing plans, herd records, births, money and farm tax.
 Can I buy Headway tags now?
-Not yet. The tags are in testing. Get in touch and we will tell you when they are ready.
+Not yet. The tags are in testing, and none has been on an animal yet. Get in touch and we will tell you when they are ready.
 What is virtual fencing?
 You draw the fence on a map. Each cow wears a tag that knows where the line is. When she walks toward it, her tag plays a tone and she learns to turn back. No posts, no wire.
 Which animals is Headway for?
@@ -900,23 +969,31 @@ Cattle already wear ear tags and you already know how to put one in. There is no
 How is the tag powered?
 It is charged by the sun. A sealed cell inside stores the charge, so there are no batteries to change. It is designed to last 15 years.
 Does it work with no cell signal?
-Yes. The tags in a herd talk to each other, and each tag keeps its fence on its own, so the fence holds where your phone has no bars.
+The fence is built to. Each tag stores its own line, so it can hold where your phone has no bars. The live map needs phone signal somewhere the group walks, because the lead tag sends the news from there.
 How much does the tag weigh?
 The weight is not final yet. We will publish it before the first sale. Tag weight matters for the ear, so we are keeping it as light as we can.
 What does it cost?
-The app has no subscription. The tags run on a cost-effective subscription. Prices come before the first sale.
+The price is not set yet. The app has no subscription. The tags will run on a subscription. We will publish the full price before the first sale. For other systems, University of Arizona economists estimate about $175 to $400 per cow in the first year, then $80 to $130 a year.
 When does a calf get its tag?
 Its record starts the day it is born, linked to its mother. The Headway tag goes on at weaning, when the ear is big enough.
 Can it tell if a cow is sick?
 Not yet. Heart rate, blood oxygen and skin temperature sensing is in development on a newer version of the tag. Today the app flags cattle that stop moving, go off alone or leave the place.
 Can it warn me about lightning?
-Yes. The lead tag in each group listens for lightning, and the app tells you when a storm is getting close to the herd.
+It is built to. The lead tag in each group listens for lightning, and the app tells you when a storm is getting close to the herd.
 Does Headway record cattle weights?
 Yes, with a walk-over scale you buy separately. The tag itself does not weigh. Each weight saves to the right animal on its own.
 Which tax forms does it fill in?
 It drafts the farm tax form for the country you are in. The United States first, then Canada, Australia and England. Your accountant checks and files.
 Who owns my data?
 You do. Export it any time. We never sell or share it without your express permission.
+Does EQIP pay for virtual fencing?
+Often. NRCS has a virtual fence option inside its Fence practice, number 382. Rates and herd minimums change by state, and much of the wording is about collars, so ask your local office before you buy.
+How long does it take to train cattle to a virtual fence?
+Plan on a few days to two weeks. In three Nebraska studies with collars, cattle were trained for 10 days to 2 weeks first.
+Is the Headway tag a GPS ear tag?
+Partly. The lead tag, worn by a few animals in each group, uses GPS. The herd tags work out where they are from the lead tags near them.
+Does virtual fencing work for horses?
+We do not make a horse tag. Research found that a sound alone did little to hold horses. Use a real fence.
 How do I contact Headway?
 Email hughheadwayag@gmail.com.
 Read next
@@ -1038,6 +1115,18 @@ Every alert goes on the animal's record, ready for your vet.
 Why we are building it
 Each animal has its own normal. The goal is to learn it and tell you when one animal drifts from it, so you check the one that needs you, not the whole herd.
 We will only say it works when it has worked on cattle.
+What is normal for a cow?
+These come from vets and universities. The tags being tested do not measure health.
+In a day Usual
+Lying down 8 to 12 hours
+Lying down, dairy cows on pasture about 9 hours
+Eating, when they forage 6 to 10 hours
+Chewing cud, dairy cows about 463 to 522 minutes
+A change is what matters. Cows with mastitis lie down less, and lame cows lie down more . Before calving, a cow often leaves the herd .
+Sources
+Merck Veterinary Manual, 2026
+University of Kentucky, 2023
+Veterinary Quarterly (review), peer reviewed, 2021
 Want Headway on your place?
 Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
 Get in touch Questions
@@ -1200,7 +1289,7 @@ URL: https://headwayfence.com/grazing/how-many-paddocks.html
 How many paddocks do you need for rotational grazing?
 Skip to the page
 How many paddocks do you need?
-There is a simple rule. Most extension guides teach the same one.
+Divide the rest days by the grazing days in each paddock, then add one. With 42 days of rest and 2 days in each paddock, that is 22 paddocks.
 Paddocks = (rest days divided by grazing days) + 1
 You add one because the herd is grazing one paddock while the others rest. WVU Extension gives this worked example: 2 days in each paddock and 42 days of rest is 42 divided by 2, plus 1, which is 22 paddocks.
 Another common setup from WSU Extension is 1 to 2 days of grazing with 20 to 30 days of rest. A less intensive system grazes 5 to 10 days with the same rest.
@@ -1210,9 +1299,6 @@ Rest days Days in each paddock
 How big should each paddock be?
 WVU Extension sizes a paddock from the grass the herd eats each day, times the number of head, times the days in the paddock, divided by the grass available per acre. Thin grass means a bigger paddock.
 The Headway paddock planner does these sums for you. It can split by size, or by grass so a paddock with thin grass is bigger.
-Quick answer
-How many paddocks do I need for rotational grazing?
-Divide the rest days by the grazing days in each paddock, then add one for the paddock the herd is in. With 42 days of rest and 2 days in each paddock, that is 22 paddocks.
 Sources
 WVU Extension: Number and Size of Paddocks in a Grazing System
 WSU Extension: Pasture Management and Problems While Grazing
@@ -1231,7 +1317,7 @@ URL: https://headwayfence.com/grazing/rest-days.html
 How many rest days does pasture need? | Headway
 Skip to the page
 How many rest days does grass need?
-Long enough to grow back before it is grazed again. How long that is depends on the grass and the season.
+Often 20 to 30 days when grass grows well, and longer when growth is slow. It has to grow back before it is grazed again.
 What the guides say
 WSU Extension describes an ideal rotation as 1 to 2 days of grazing with 20 to 30 days of rest for each paddock. WVU Extension's worked example uses 42 days of rest. The University of Maine says grazed plants should be protected until they have recovered.
 The point is the same: rest is measured by the grass, not the calendar. Fast spring growth recovers sooner. Slow summer or dry growth needs longer.
@@ -1241,9 +1327,6 @@ Work out the paddocks: rest days divided by grazing days, plus one.
 Look at the grass before each move. If it has not grown back, slow the rotation down.
 Write down what happened, so next year's plan is better.
 The Headway app shows days since each paddock was grazed, and the plan next to what really happened.
-Quick answer
-How many days of rest does pasture need?
-It depends on how fast the grass is growing. WSU Extension describes 20 to 30 days of rest with 1 to 2 days of grazing. Slow growth needs longer rest.
 Sources
 WSU Extension: Pasture Management and Problems While Grazing
 WVU Extension: Number and Size of Paddocks in a Grazing System
@@ -1291,3 +1374,129 @@ Photo: Bob Nichols, USDA Natural Resources Conservation Service , Public domain 
 Photo: Scott Bauer , Public domain , cropped
 Photo: USFWS Mountain Prairie , Public domain , cropped
 Aerial photos: USGS The National Map , public domain
+
+## Virtual fencing cost per cow: what to budget
+
+URL: https://headwayfence.com/virtual-fencing/cost.html
+
+Virtual fencing cost per cow: what to budget
+Skip to the page
+How much does virtual fencing cost per cow?
+For the systems on sale now, University of Arizona economists estimate about $175 to $400 per cow in the first year , then $80 to $130 per cow each year . It depends on the company and the herd size. Headway has not set its price yet.
+Written by Headway Ag LLC . We are building a virtual fence ear tag, so check the sources too.
+The numbers in one place
+The virtual fence figures are for systems other companies sell now.
+What Cost Who says so
+Virtual fence, first year $175 to $400 per cow University of Arizona
+Virtual fence, each year after $80 to $130 per cow University of Arizona
+Five-wire fence, one mile About $16,000 New Mexico State University
+The same mile in rough country Over $40,000 New Mexico State University
+What moves the price
+How many head you run. Fixed costs spread out over a bigger herd.
+Whether you need a base station or tower on your place.
+The yearly fee for each animal.
+Batteries, and the time it takes to change them.
+Your own time to train the herd and to find and replace lost devices.
+Does it pay for itself?
+Not always. The Arizona study counted the time saved and the fence you do not have to build. On those alone, none of the systems it looked at paid for themselves . What it can add is better use of your grass and ground you can rest, and those are worth different amounts on every place.
+How long it lasts matters too. NRCS plans on 7 years for a virtual fence and 20 for a wire one .
+A quick sum for your place
+Take 100 cows. At the Arizona figures that is $17,500 to $40,000 in the first year, then $8,000 to $13,000 a year. At $16,000 a mile, the first-year money would build about 1 to 2.5 miles of five-wire fence. If you need many miles of inside fence, or you want to move it often, a virtual fence looks better. If you need one short fence that never moves, wire is hard to beat.
+What will Headway cost?
+The price is not set. The app has no subscription. The tags will run on a subscription, and there is no tower to buy. We will publish the full price before the first sale.
+Some programs help pay for virtual fence. See what NRCS and USDA offer .
+Sources
+University of Arizona Cooperative Extension, 2025
+New Mexico State University, 2024
+Nebraska Extension (UNL Beef), 2026
+Read next
+Cost share for virtual fence
+How to choose a virtual fence
+The paddock planner
+Want Headway on your place?
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
+Get in touch Questions
+
+## Virtual fence cost share: NRCS EQIP and USDA help
+
+URL: https://headwayfence.com/virtual-fencing/cost-share.html
+
+Virtual fence cost share: NRCS EQIP and USDA help
+Skip to the page
+Can EQIP help pay for a virtual fence?
+Often, yes. NRCS has a virtual fence option inside its Fence practice, number 382 . Rates and herd minimums change by state, so ask your local office before you buy.
+Written by Headway Ag LLC . We are building a virtual fence ear tag, so check the sources too.
+Programs that can help
+Program What it does Watch for
+NRCS EQIP Fence practice 382 can cover virtual fence Rates and minimums differ by state. In fiscal 2026 Kansas listed $5,815.91 for a transmitter station
+Grassland CRP USDA lets it share the cost of virtual fence Horses and pigs are not eligible
+USDA disaster help Can help pay for virtual fence after a disaster The operation must manage at least 125 head
+Nebraska and Missouri project $100 for each virtual fence collar Has a closing date. Check that it is still open
+How many head do you need?
+It depends on the state. Arizona NRCS set a minimum of 51 cattle, with no minimum for sheep and goats . Your state may set a different number or none.
+You still need a real boundary fence
+NRCS says physical fence will still be needed in some areas . Plan on a virtual fence for the inside of the place.
+What to ask your NRCS office
+Is virtual fence on this year's payment list in our state, and at what rate?
+Is there a smallest herd size?
+Does an ear tag count, or only a collar? Much of the wording today is about collars.
+Do I have to be approved before I buy? Ask this first.
+When is the next sign-up date?
+In Florida, ask your county USDA service center. We could not confirm a Florida rate, so we do not list one.
+Can I use it for Headway?
+Not yet. Headway tags are in testing and are not on sale. We do not know yet whether each program will accept an ear tag. When we do, we will say so here.
+Sources
+Nebraska Extension (UNL Beef), 2026
+USDA NRCS Kansas, 2026
+USDA Farm Service Agency, 2026
+USDA Farm Service Agency, 2026
+KUVR Rural Radio, from a University of Nebraska-Lincoln release, 2026
+University of Arizona Cooperative Extension, 2025
+USDA NRCS, 2024
+Read next
+What virtual fencing costs
+Sheep and goats
+Get in touch
+Want Headway on your place?
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
+Get in touch Questions
+
+## Virtual fence for sheep and goats: what studies show
+
+URL: https://headwayfence.com/virtual-fencing/sheep-and-goats.html
+
+Virtual fence for sheep and goats: what studies show
+Skip to the page
+Does virtual fencing work for sheep and goats?
+Small studies with collars show that both can learn it. Headway's own fence tag has not been tested on sheep or goats, so keep them behind a real or portable fence for now.
+Written by Headway Ag LLC . We are building a virtual fence ear tag, so check the sources too.
+What sheep studies found
+In two small trials, sheep stayed inside the line 99.8 and 92.2 percent of the time .
+In another, it took about eight tries at the fence to link the tone with what comes after it.
+A flock was not held when only a third of the sheep wore a device . The others drew them through the line.
+What goat studies found
+In a Norwegian field study, 22 goats got out on day one, and none on days four and five .
+A 2025 trial saw goats learn, and said it still needs testing in real farm conditions .
+On one farm, virtual fence took about 147 minutes less work for each paddock than moving electric netting.
+Why the whole flock needs one
+Sheep follow each other. If some of the flock can walk through the line, the rest will want to go too. Plan on a device for every grown animal, and check on young ones that do not wear one.
+Is it allowed where you live?
+Rules differ. South Australia approves virtual fencing for cattle only . Check your local rules before you buy.
+What Headway does for sheep and goats
+The app is being built for sheep and goats as well as cattle: paddock plans, lambing and kidding dates, treatments, weights and records. The fence tag in testing is cattle size, and a sheep or goat has a smaller ear. We will say it works on them when it has.
+Where each animal stands
+Sources
+Animals (MDPI), CSIRO, peer reviewed, 2023
+Animals (MDPI), peer reviewed, 2018
+PeerJ, peer reviewed, 2020
+Applied Animal Behaviour Science, 2022
+animal (Elsevier), peer reviewed, 2025
+SARE farmer grant report, 2023
+Government of South Australia, 2026
+Read next
+Which animals Headway is for
+Animal welfare
+Calving, lambing and kidding
+Want Headway on your place?
+Our first ranches are already lined up. Tell us about yours and we will keep you posted as the tags come along.
+Get in touch Questions

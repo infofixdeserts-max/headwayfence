@@ -462,3 +462,5 @@ body #seo-consent button{min-height:46px;font-size:16px;flex:1 1 40%}
 
 @media (max-width:1080px){.herdmap{grid-template-columns:minmax(0,1fr)}.hm-side{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}.hm-kinds,.hm-range,.hm-ends{grid-column:1/-1}.hm-rows{grid-row:span 2}}
 @media (max-width:700px){.hm-map{aspect-ratio:302/346}.hm-in{left:-58.3%;top:-85.5%;width:331%}.hm-side{display:flex;padding:14px}.hm-key i{width:80px}.hm-kind-note{margin:0}}
+.nums th[scope=row]{white-space:normal}
+@media (max-width:900px){.nums th,.nums td,.nums thead th{white-space:normal;overflow-wrap:break-word}}

@@ -23,23 +23,26 @@
 ## The system
 
 - [The whole Headway system: tags, map and ranch app](https://headwayfence.com/system.html): How Headway fits together: herd tags hold the fence, a lead tag carries the news, and one app shows the map, plans and records. No tower to build.
-- [Headway for beef, dairy, sheep, goats and pigs](https://headwayfence.com/livestock.html): Which animals Headway is for: one app for cattle, dairy cows, sheep, goats and pigs, and a fence tag in testing for cattle. What works for each today.
+- [Virtual fence by animal: cattle, sheep, goats and pigs](https://headwayfence.com/livestock.html): Which animals a virtual fence is used on today, and where Headway stands for beef cattle, dairy cows, sheep, goats and pigs. One app for all five.
 
 ## Virtual fencing
 
-- [How virtual fencing for cattle works | Headway](https://headwayfence.com/virtual-fencing/): Draw a fence on a map and send it to solar ear tags. Cattle hear a tone at the line and learn to turn back. How it works, how cattle learn it, and its limits.
-- [Is virtual fencing humane? Our welfare rules | Headway](https://headwayfence.com/virtual-fencing/welfare.html): Sound first, a mild stimulus only as the last step and off until you turn it on. Never when unsure, never on the way back, tones only for calves.
+- [What is virtual fencing for cattle and how it works](https://headwayfence.com/virtual-fencing/): A fence drawn on a map and held by a tag or collar on each animal. How cattle learn it, how long it takes, how well it holds and its limits.
+- [Virtual fencing cost per cow: what to budget](https://headwayfence.com/virtual-fencing/cost.html): What university studies say virtual fence costs per cow, how that compares with a mile of wire, and where Headway's own price stands.
+- [Virtual fence cost share: NRCS EQIP and USDA help](https://headwayfence.com/virtual-fencing/cost-share.html): How NRCS and USDA help pay for virtual fence, which animals are left out, herd minimums in some states and what to ask your local office.
+- [Virtual fence for sheep and goats: what studies show](https://headwayfence.com/virtual-fencing/sheep-and-goats.html): What research says about virtual fencing for sheep and goats: learning, escapes and flock rules. Headway's tag is not tested on them yet.
+- [Is virtual fencing humane and legal? What to know](https://headwayfence.com/virtual-fencing/welfare.html): How cattle learn a virtual fence, the limits Headway builds in, what research says and where the law limits its use. Tone first, every time.
 - [Strip grazing cattle with a virtual fence | Headway](https://headwayfence.com/virtual-fencing/breaks.html): Why strip graze, what research says about grazing days per acre, and how Headway draws front and back fences on a map with no temporary wire.
 - [Keep-out zones for cattle: creeks, yards, pivots | Headway](https://headwayfence.com/virtual-fencing/keep-out-zones.html): Keep cattle off creek banks, the yard, pivot towers, bogs and new seedings with keep-out zones drawn on a map. No posts, no wire, as many as you need.
 - [How to move cattle without fencing | Headway](https://headwayfence.com/virtual-fencing/herding.html): Guide a group of cattle to new ground, split calves or steers into their own group, and move the herd on a schedule from an app, with no inside fence.
-- [Ear tag or collar? Collarless virtual fencing | Headway](https://headwayfence.com/virtual-fencing/ear-tag-or-collar.html): Collar or ear tag for a virtual fence? The honest trade: fitting, refitting, size, weight and power, and why Headway chose a solar ear tag for cattle.
+- [Virtual fence ear tag or collar: the honest trade](https://headwayfence.com/virtual-fencing/ear-tag-or-collar.html): Ear tag or neck collar for virtual fencing: fit, growth, weight, power and calves, with university research on what an ear can carry.
 - [How to choose a virtual fence for cattle | Headway](https://headwayfence.com/virtual-fencing/choosing.html): Questions to ask before you buy a virtual fence: the full yearly cost, base stations, no signal, collar or ear tag, welfare limits. With Headway's answers.
 
 ## The ear tag
 
-- [Virtual fence ear tag for cattle, solar powered | Headway](https://headwayfence.com/ear-tag/): A solar ear tag that holds a virtual fence for cattle and shows where every animal is. One part each side of the ear, no collar. In testing.
+- [Solar ear tag for cattle: virtual fence and tracking](https://headwayfence.com/ear-tag/): A solar ear tag built to hold a virtual fence and show where cattle are on a map. Tone first, no collar, no tower. In testing, not on sale yet.
 - [Solar ear tag for cattle, no batteries to change | Headway](https://headwayfence.com/ear-tag/solar.html): Headway ear tags are charged by the sun, with no batteries to change and no charging station. Sealed against rain, mud and dust, designed to last 15 years.
-- [Virtual fencing for cattle with no cell signal | Headway](https://headwayfence.com/ear-tag/coverage.html): Ranches have dead spots. Headway tags keep the fence on their own and pass news along the herd, with no tower to build. The app tells you if a tag goes quiet.
+- [Virtual fence with no cell service: how it works](https://headwayfence.com/ear-tag/coverage.html): What a virtual fence still does with no cell signal, what waits for a connection, and how cell, base station and satellite systems differ.
 - [Lightning alerts for cattle | Headway ear tags](https://headwayfence.com/ear-tag/lightning.html): The Headway lead tag listens for lightning and warns you when a storm nears the herd, so one tap can move cattle off high ground or away from lone trees.
 - [Automatic cattle weight records | Headway](https://headwayfence.com/ear-tag/weighing.html): The tag does not weigh. It works with a walk-over scale, so every weight saves to the right animal with no typing, on the days you pick.
 - [Tap a tag: cattle records in the field | Headway](https://headwayfence.com/ear-tag/tap-a-tag.html): Hold your phone to a Headway ear tag and that animal's record opens in the field, even with no signal. Handy for the vet in the pen.
@@ -49,7 +52,7 @@
 ## The app
 
 - [Ranch app for grazing, herd and calving, no subscription](https://headwayfence.com/software/): One ranch app with no subscription: paddock planner, season grazing plan, herd records, calving board, money and farm tax drafts. In development.
-- [Paddock planner app for rotational grazing | Headway](https://headwayfence.com/software/planner.html): Click your place, tell it your herd and rest days, and get even paddocks around ponds, creeks, roads and buildings in grazing order. Edit by hand.
+- [Rotational grazing planner: paddocks and rest days](https://headwayfence.com/software/planner.html): Work out how many paddocks you need, how long to rest grass, and let the planner draw paddocks around water, roads and buildings.
 - [Grazing plan app for the whole season | Headway](https://headwayfence.com/software/grazing.html): Plan which group grazes where and when. Moves happen on time once you OK them, and you see the plan next to where the cattle really grazed.
 - [Calving board app for beef herds | Headway](https://headwayfence.com/software/calving.html): Due dates from breeding or pregnancy checks, cows to watch on a map, a crew phone view that points the way, and calves linked to their mothers.
 - [Cattle health, breeding and lifetime records | Headway](https://headwayfence.com/software/records.html): Every animal's story in one place, from birth to sale: family lines, vaccines and treatments with withdrawal dates, weights and every paddock.
